@@ -4,25 +4,25 @@ import { useEffect, useState, useRef } from "react";
 
 const metrics = [
   { 
-    value: 12847392, 
-    suffix: "", 
+    value: 10000, 
+    suffix: "+", 
     prefix: "",
-    label: "Tasks completed today",
-    sublabel: "by 23,847 active agents",
+    label: "Green Heroes",
+    sublabel: "joined the movement",
   },
   { 
-    value: 99, 
-    suffix: ".99%", 
+    value: 50, 
+    suffix: "+", 
     prefix: "",
-    label: "Availability",
-    sublabel: "across all regions",
+    label: "Countries",
+    sublabel: "worldwide participation",
   },
   { 
-    value: 340, 
-    suffix: "ms", 
-    prefix: "<",
-    label: "Average execution",
-    sublabel: "p99 latency",
+    value: 100, 
+    suffix: "%", 
+    prefix: "",
+    label: "Sustainable",
+    sublabel: "commitment to impact",
   },
 ];
 
