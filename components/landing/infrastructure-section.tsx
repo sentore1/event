@@ -53,7 +53,7 @@ export function InfrastructureSection() {
               <img
                 src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/world-3i68QNWJwmO7W19ztZWbevAwJQHzYL.png"
                 alt="Global network sphere"
-                className="w-full h-full object-contain object-center"
+                className="w-full h-full object-contain object-center green-filter-medium"
               />
             </div>
 
@@ -145,8 +145,6 @@ export function InfrastructureSection() {
                 <span className="text-2xl text-muted-foreground">countries</span>
               </div>
               <p className="text-muted-foreground max-w-md">Engaged communities creating environmental impact globally</p>
-                Compute nodes distributed globally for maximum redundancy and minimum latency.
-              </p>
             </div>
           </div>
 

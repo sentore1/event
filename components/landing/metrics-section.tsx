@@ -274,7 +274,7 @@ export function MetricsSection() {
             src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/real-time-graph-INFmn3u0MlUwvNPynoIhwxtPaPjxM5.png"
             alt=""
             aria-hidden="true"
-            className="w-full h-auto object-cover"
+            className="w-full h-auto object-cover green-filter-medium"
           />
         </div>
 

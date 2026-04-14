@@ -134,7 +134,7 @@ export function IntegrationsSection() {
           src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/connection-KeJwWPQvn6l0a7C48tCARYtNEdC92H.png"
           alt=""
           aria-hidden="true"
-          className="w-full h-auto object-cover"
+          className="w-full h-auto object-cover green-filter-medium"
         />
       </div>
 

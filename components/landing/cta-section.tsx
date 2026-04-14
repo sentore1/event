@@ -87,7 +87,7 @@ export function CtaSection() {
                 <img
                   src="/images/bridge.png"
                   alt="Connected community of green heroes"
-                  className="w-full h-full object-contain object-bottom"
+                  className="w-full h-full object-contain object-bottom green-filter-medium"
                 />
               </div>
             </div>

@@ -97,7 +97,7 @@ export function PricingSection() {
               <img
                 src="/images/whale.png"
                 alt="Organic whale"
-                className="w-full h-full object-contain object-center"
+                className="w-full h-full object-contain object-center green-filter-medium"
               />
             </div>
 
