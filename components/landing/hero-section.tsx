@@ -1,8 +1,6 @@
 "use client";
 
 import { useEffect, useState, useRef } from "react";
-import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
 
 const words = ["inspire", "create", "protect", "transform"];
 
@@ -122,19 +120,30 @@ export function HeroSection() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex flex-col justify-center items-start overflow-hidden bg-gradient-to-b from-primary via-primary/95 to-background">
-      {/* Background elements */}
-      <div className="absolute inset-0 z-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-accent/20 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 -left-20 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
+    <section className="relative min-h-screen flex flex-col justify-center items-start overflow-hidden bg-black">
+      {/* Background video */}
+      <div className="absolute inset-0 z-0">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          aria-hidden="true"
+          className="w-full h-full object-cover object-center opacity-80"
+        >
+          <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/bg-hero-0BnFGdr81Ifnj3WbBZoNt1KE4D5DMT.mp4" type="video/mp4" />
+        </video>
+        {/* Subtle overlay to ensure text readability on the left */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/60" />
       </div>
 
       {/* Subtle grid lines */}
-      <div className="absolute inset-0 z-[2] overflow-hidden pointer-events-none opacity-10">
+      <div className="absolute inset-0 z-[2] overflow-hidden pointer-events-none opacity-20">
         {[...Array(8)].map((_, i) => (
           <div
             key={`h-${i}`}
-            className="absolute h-px bg-white/30"
+            className="absolute h-px bg-white/10"
             style={{
               top: `${12.5 * (i + 1)}%`,
               left: 0,
@@ -145,7 +154,7 @@ export function HeroSection() {
         {[...Array(12)].map((_, i) => (
           <div
             key={`v-${i}`}
-            className="absolute w-px bg-white/30"
+            className="absolute w-px bg-white/10"
             style={{
               left: `${8.33 * (i + 1)}%`,
               top: 0,
@@ -156,53 +165,34 @@ export function HeroSection() {
       </div>
       
       <div className="relative z-10 w-full max-w-[1400px] mx-auto px-6 lg:px-12 py-32 lg:py-40">
-        <div className="lg:max-w-[60%]">
+        <div className="lg:max-w-[55%]">
         {/* Eyebrow */}
         <div 
           className={`mb-8 transition-all duration-700 ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
-          <span className="inline-flex items-center gap-3 text-sm font-mono text-white/70">
-            <span className="w-8 h-px bg-white/50" />
-            A Cultural & Environmental Movement
+          <span className="inline-flex items-center gap-3 text-sm font-mono text-white/60">
+            <span className="w-8 h-px bg-white/30" />
+            Global Green Heroes Festival
           </span>
         </div>
         
         {/* Main headline */}
-        <div className="mb-8">
+        <div className="mb-12">
           <h1 
-            className={`text-left text-[clamp(2.5rem,7vw,5.5rem)] font-display leading-[1.1] tracking-tight text-white transition-all duration-1000 ${
+            className={`text-left text-[clamp(2rem,6vw,7rem)] font-display leading-[0.92] tracking-tight text-white transition-all duration-1000 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            <span className="block">Creativity that</span>
-            <span className="block">
+            <span className="block whitespace-nowrap">Environmental action through</span>
+            <span className="block whitespace-nowrap">
+              creativity that{" "}
               <span className="relative inline-block">
                 <BlurWord word={words[wordIndex]} trigger={wordIndex} />
               </span>
-              {" "}the planet
             </span>
           </h1>
-        </div>
-        
-        {/* Description */}
-        <p className={`text-lg text-white/80 mb-8 leading-relaxed max-w-2xl transition-all duration-700 delay-200 ${
-          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-        }`}>
-          The Global Green Heroes Festival brings together communities, artists, activists, and innovators to promote environmental conservation through the power of creative expression.
-        </p>
-        
-        {/* CTA Buttons */}
-        <div className={`flex flex-wrap gap-4 transition-all duration-700 delay-300 ${
-          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-        }`}>
-          <Button size="lg" className="bg-accent hover:bg-accent/90 text-primary rounded-full font-semibold">
-            Get Tickets <ArrowRight className="ml-2 w-5 h-5" />
-          </Button>
-          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 rounded-full font-semibold">
-            Donate Now
-          </Button>
         </div>
         </div>
       </div>
@@ -213,15 +203,15 @@ export function HeroSection() {
           isVisible ? "opacity-100" : "opacity-0"
         }`}
       >
-        <div className="max-w-[1400px] mx-auto flex items-start gap-10 lg:gap-20 flex-wrap">
+        <div className="max-w-[1400px] mx-auto flex items-start gap-10 lg:gap-20">
           {[
-            { value: "50+", label: "countries participating" },
-            { value: "10K+", label: "green heroes movement" },
-            { value: "June 5", label: "World Environment Day" },
+            { value: "50+", label: "countries involved" },
+            { value: "99%", label: "sustainability focus" },
+            { value: "2026", label: "festival year" },
           ].map((stat) => (
             <div key={stat.label} className="flex flex-col gap-2">
-              <span className="text-3xl lg:text-4xl font-display text-accent font-bold">{stat.value}</span>
-              <span className="text-xs text-white/70 leading-tight">
+              <span className="text-3xl lg:text-4xl font-display text-white">{stat.value}</span>
+              <span className="text-xs text-white/50 leading-tight">
                 {stat.label}
               </span>
             </div>
