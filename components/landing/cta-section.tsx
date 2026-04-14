@@ -78,7 +78,7 @@ export function CtaSection() {
                 </div>
 
                 <p className="text-sm text-muted-foreground mt-8 font-mono">
-                  1,000 free tasks with COMPUTE
+                  Join 10,000+ Green Heroes worldwide
                 </p>
               </div>
 
@@ -86,7 +86,7 @@ export function CtaSection() {
               <div className="hidden lg:flex items-end justify-center w-[600px] h-[650px] -mr-16">
                 <img
                   src="/images/bridge.png"
-                  alt="Two trees connected by glowing arcs"
+                  alt="Connected community of green heroes"
                   className="w-full h-full object-contain object-bottom"
                 />
               </div>

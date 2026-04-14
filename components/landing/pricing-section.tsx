@@ -120,9 +120,9 @@ export function PricingSection() {
                 {/* Popular badge */}
                 {plan.highlight && (
                   <div className="absolute -top-4 left-8 right-8 flex justify-center">
-                    <span className="inline-flex items-center gap-2 px-4 py-2 bg-foreground text-background text-xs font-mono uppercase tracking-widest">
+                    <span className="inline-flex items-center gap-2 px-4 py-2 bg-accent text-primary text-xs font-mono uppercase tracking-widest">
                       <Zap className="w-3 h-3" />
-                      Most Popular
+                      Recommended
                     </span>
                   </div>
                 )}
