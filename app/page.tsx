@@ -10,6 +10,7 @@ import { DevelopersSection } from "@/components/landing/developers-section";
 import { TestimonialsSection } from "@/components/landing/testimonials-section";
 import { PricingSection } from "@/components/landing/pricing-section";
 import { QrRegistrationSection } from "@/components/landing/qr-registration-section";
+import { CountdownSection } from "@/components/landing/countdown-section";
 import { CtaSection } from "@/components/landing/cta-section";
 import { FooterSection } from "@/components/landing/footer-section";
 
@@ -18,6 +19,7 @@ export default function Home() {
     <main className="relative min-h-screen overflow-x-hidden">
       <Navigation />
       <HeroSection />
+      <CountdownSection />
       <FeaturesSection />
       <HowItWorksSection />
       <InfrastructureSection />

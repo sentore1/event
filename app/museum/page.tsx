@@ -21,11 +21,11 @@ const heroFeatures = [
 
 export default function MuseumPage() {
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-black">
       <Navigation />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6 lg:px-12 bg-gradient-to-b from-primary/15 to-background">
+      <section className="pt-32 pb-20 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
           <div className="mb-16">
             <span className="inline-flex items-center gap-3 text-sm font-mono text-primary mb-6">
@@ -42,7 +42,7 @@ export default function MuseumPage() {
 
           {/* What the Museum Represents */}
           <div className="bg-primary/10 border border-primary/20 rounded-2xl p-8 lg:p-12">
-            <h2 className="text-2xl font-display mb-6">🌿 What the Museum Represents</h2>
+            <h2 className="text-2xl font-display mb-6">What the Museum Represents</h2>
             <p className="text-foreground/80 mb-6 leading-relaxed">
               The Global Green Heroes Museum is designed to document and celebrate environmental initiatives, festival highlights, youth programs, artistic expressions, and stories of individuals making an impact.
             </p>
@@ -54,9 +54,9 @@ export default function MuseumPage() {
       </section>
 
       {/* Museum Features */}
-      <section className="py-20 px-6 lg:px-12 bg-card/50">
+      <section className="py-20 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
-          <h2 className="text-4xl font-display mb-16">✨ Museum Features</h2>
+          <h2 className="text-4xl font-display mb-16">Museum Features</h2>
           
           <div className="grid md:grid-cols-2 gap-6">
             {heroFeatures.map((feature) => {
@@ -76,7 +76,7 @@ export default function MuseumPage() {
       </section>
 
       {/* Gallery Categories */}
-      <section className="py-20 px-6 lg:px-12 bg-background">
+      <section className="py-20 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
           <h2 className="text-4xl font-display mb-4">📸 Gallery Categories</h2>
           <p className="text-lg text-foreground/70 mb-12 max-w-2xl">

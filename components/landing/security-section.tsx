@@ -57,9 +57,7 @@ export function SecuritySection() {
   }, []);
 
   return (
-    <section id="security" ref={sectionRef} className="relative py-32 lg:py-40 overflow-hidden">
-      {/* Background accent removed */}
-      
+    <section id="security" ref={sectionRef} className="relative py-32 lg:py-40 overflow-hidden bg-black">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         {/* Header */}
         <div className="mb-20">

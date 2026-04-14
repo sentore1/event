@@ -41,18 +41,18 @@ const shopProducts = [
     name: "Global Green Heroes T-Shirt",
     description: "100% organic cotton featuring the festival logo",
     price: 25,
-    image: "🌍",
+    image: "/images/tshirt.jpg",
     features: ["Sustainable production", "Multiple sizes", "Eco-friendly cotton"],
   },
 ];
 
 export default function SupportPage() {
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-black">
       <Navigation />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-16 px-6 lg:px-12 bg-gradient-to-b from-primary/10 to-background">
+      <section className="pt-32 pb-16 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
           <div className="mb-16">
             <span className="inline-flex items-center gap-3 text-sm font-mono text-primary mb-6">
@@ -77,10 +77,10 @@ export default function SupportPage() {
       </section>
 
       {/* Donation Section */}
-      <section className="py-20 px-6 lg:px-12 bg-background">
+      <section className="py-20 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
           <div className="mb-16">
-            <h2 className="text-4xl font-display mb-4">🌿 Make a Donation</h2>
+            <h2 className="text-4xl font-display mb-4">Make a Donation</h2>
             <p className="text-lg text-foreground/70 max-w-2xl">
               Your donation directly supports environmental education programs, tree planting initiatives, youth climate leadership programs, sustainable art projects, and eco-friendly festival operations.
             </p>

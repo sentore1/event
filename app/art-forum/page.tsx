@@ -32,17 +32,17 @@ const whyArtForGreen = [
 ];
 
 const forumActivities = [
-  { icon: "🎤", title: "Keynote Talks", description: "On art and environmental responsibility" },
-  { icon: "🎨", title: "Art Showcases", description: "Environmental art exhibitions and displays" },
-  { icon: "🧠", title: "Panel Discussions", description: "With artists, activists, and innovators" },
-  { icon: "🌱", title: "Youth Leadership", description: "Climate leadership conversations" },
-  { icon: "🎶", title: "Creative Performances", description: "Promoting environmental awareness" },
-  { icon: "🤝", title: "Networking", description: "Between creatives, organizations, and communities" },
+  { title: "Keynote Talks", description: "On art and environmental responsibility" },
+  { title: "Art Showcases", description: "Environmental art exhibitions and displays" },
+  { title: "Panel Discussions", description: "With artists, activists, and innovators" },
+  { title: "Youth Leadership", description: "Climate leadership conversations" },
+  { title: "Creative Performances", description: "Promoting environmental awareness" },
+  { title: "Networking", description: "Between creatives, organizations, and communities" },
 ];
 
 const youthPrograms = [
   {
-    title: "🌿 The Green Heroes Club",
+    title: "The Green Heroes Club",
     description: "Youth movement emerging from the Art for Green Initiative Forum",
     activities: [
       "Lead local environmental initiatives",
@@ -53,7 +53,7 @@ const youthPrograms = [
     ],
   },
   {
-    title: "🏫 In-School Program",
+    title: "In-School Program",
     description: "Green Heroes School Initiative",
     activities: [
       "Environmental awareness talks",
@@ -63,7 +63,7 @@ const youthPrograms = [
     ],
   },
   {
-    title: "🌍 Out-of-School Youth Program",
+    title: "Out-of-School Youth Program",
     description: "District Community Outreach",
     activities: [
       "Environmental awareness sessions",
@@ -76,11 +76,11 @@ const youthPrograms = [
 
 export default function ArtForumPage() {
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-black">
       <Navigation />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6 lg:px-12 bg-gradient-to-b from-primary/20 to-background">
+      <section className="pt-32 pb-20 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
           <div className="mb-16">
             <span className="inline-flex items-center gap-3 text-sm font-mono text-primary mb-6">

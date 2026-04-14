@@ -6,7 +6,7 @@ import { Trophy, Star, Film, Music, Palette, Leaf } from "lucide-react";
 const awardCategories = [
   {
     icon: Film,
-    title: "🎬 Film & Storytelling Awards",
+    title: "Film & Storytelling Awards",
     description: "Recognizing filmmakers and storytellers using cinema to highlight environmental issues",
     awards: [
       "Best Environmental Feature Film",
@@ -19,7 +19,7 @@ const awardCategories = [
   },
   {
     icon: Music,
-    title: "🎵 Music Awards",
+    title: "Music Awards",
     description: "Music is powerful for mobilizing people around environmental causes",
     awards: [
       "Green Anthem of the Year",
@@ -31,7 +31,7 @@ const awardCategories = [
   },
   {
     icon: Palette,
-    title: "👗 Sustainable Fashion Awards",
+    title: "Sustainable Fashion Awards",
     description: "Highlighting designers using sustainable materials and ethical production",
     awards: [
       "Best Sustainable Fashion Designer",
@@ -43,7 +43,7 @@ const awardCategories = [
   },
   {
     icon: Palette,
-    title: "🎨 Visual Arts Awards",
+    title: "Visual Arts Awards",
     description: "Celebrating artists who use visual arts to communicate environmental messages",
     awards: [
       "Best Environmental Artwork",
@@ -55,7 +55,7 @@ const awardCategories = [
   },
   {
     icon: Leaf,
-    title: "🌱 Community & Impact Awards",
+    title: "Community & Impact Awards",
     description: "Honoring real-world environmental action and leadership",
     awards: [
       "Green Heroes Community Award",
@@ -67,7 +67,7 @@ const awardCategories = [
   },
   {
     icon: Star,
-    title: "🌍 Festival Special Awards",
+    title: "Festival Special Awards",
     description: "Unique awards recognizing exceptional environmental leadership",
     awards: [
       "Global Green Hero Award",
@@ -87,11 +87,11 @@ const selectionProcess = [
 
 export default function AwardsPage() {
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-black">
       <Navigation />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6 lg:px-12 bg-gradient-to-b from-accent/20 to-background">
+      <section className="pt-32 pb-20 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
           <div className="mb-16">
             <span className="inline-flex items-center gap-3 text-sm font-mono text-primary mb-6">
@@ -140,7 +140,7 @@ export default function AwardsPage() {
       </section>
 
       {/* Why Awards Matter */}
-      <section className="py-20 px-6 lg:px-12 bg-primary/5">
+      <section className="py-20 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
           <h2 className="text-4xl font-display mb-16">🌍 Why These Awards Matter</h2>
           

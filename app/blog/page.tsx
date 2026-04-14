@@ -72,11 +72,11 @@ const categories = [
 
 export default function BlogPage() {
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-black">
       <Navigation />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6 lg:px-12 bg-gradient-to-b from-primary/10 to-background">
+      <section className="pt-32 pb-20 px-6 lg:px-12 bg-black">
         <div className="max-w-[1200px] mx-auto">
           <div className="mb-16">
             <span className="inline-flex items-center gap-3 text-sm font-mono text-primary mb-6">
