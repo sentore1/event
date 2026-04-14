@@ -21,8 +21,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'COMPUTE - AI Agents for Distributed Computing',
-  description: 'Deploy autonomous AI agents on distributed infrastructure. Offload complex tasks to intelligent workers that run 24/7.',
+  title: 'Global Green Heroes Festival | Environmental Creativity & Sustainability',
+  description: 'Join the Global Green Heroes Festival - a cultural platform promoting environmental conservation, sustainable living, and climate action through art, creativity, and community collaboration.',
   generator: 'v0.app',
 }
 
