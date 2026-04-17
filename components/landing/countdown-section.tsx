@@ -35,19 +35,19 @@ export function CountdownSection() {
   }, []);
 
   return (
-    <section className="relative py-24 lg:py-32 overflow-hidden bg-gradient-to-b from-primary to-primary/80">
+    <section className="relative py-24 lg:py-32 overflow-hidden bg-white">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div className="flex flex-col items-center justify-center text-center">
-          <span className="inline-flex items-center gap-2 px-4 py-2 bg-accent/20 text-accent rounded-full text-sm font-mono mb-8">
-            <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
-            Festival Countdown
-          </span>
-
-          <h2 className="text-5xl md:text-6xl lg:text-7xl font-display mb-16 text-white">
+          <h2 className="text-5xl md:text-6xl lg:text-7xl font-display mb-6 text-black">
             Global Green Heroes Festival 2026
           </h2>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 mb-16">
+          <span className="inline-flex items-center gap-2 px-4 py-2 bg-black/10 text-black rounded-full text-sm font-mono mb-12">
+            <span className="w-2 h-2 rounded-full bg-black animate-pulse" />
+            Festival Countdown
+          </span>
+
+          <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-12">
             {[
               { label: "Days", value: timeLeft.days },
               { label: "Hours", value: timeLeft.hours },
@@ -56,32 +56,32 @@ export function CountdownSection() {
             ].map((item) => (
               <div
                 key={item.label}
-                className="flex flex-col items-center justify-center p-6 md:p-8 bg-white/10 backdrop-blur-sm rounded-xl border border-white/20 hover:border-white/40 transition-colors"
+                className="flex flex-col items-center justify-center min-w-[140px] md:min-w-[180px] p-8 md:p-10 bg-black/10 backdrop-blur-sm rounded-3xl border border-black/20 hover:border-accent hover:bg-black/15 transition-all duration-300 hover:scale-105"
               >
-                <div className="text-4xl md:text-5xl lg:text-6xl font-display text-white font-bold mb-2">
+                <div className="text-5xl md:text-6xl lg:text-7xl font-display text-black font-bold mb-3">
                   {String(item.value).padStart(2, "0")}
                 </div>
-                <div className="text-sm md:text-base font-mono text-white/70 uppercase">
+                <div className="text-xs md:text-sm font-mono text-black/60 uppercase tracking-wider">
                   {item.label}
                 </div>
               </div>
             ))}
           </div>
 
-          <p className="text-lg md:text-xl text-white/80 max-w-2xl">
+          <p className="text-base md:text-lg text-black/70 max-w-3xl mb-10">
             Join thousands of environmental advocates, artists, and leaders worldwide for the most impactful festival celebration of creativity and sustainability.
           </p>
 
-          <div className="mt-12 flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row gap-4">
             <a
               href="/green-at-home"
-              className="px-8 py-3 bg-white text-primary font-semibold rounded-full hover:bg-white/90 transition-colors"
+              className="px-8 py-3 bg-black text-white font-semibold rounded-full hover:bg-gray-900 transition-colors border border-black/20"
             >
               Get Early Access
             </a>
             <a
               href="/support"
-              className="px-8 py-3 border border-white text-white font-semibold rounded-full hover:bg-white/10 transition-colors"
+              className="px-8 py-3 border border-black/30 text-black font-semibold rounded-full hover:bg-black/10 hover:border-black/50 transition-colors"
             >
               Learn More
             </a>

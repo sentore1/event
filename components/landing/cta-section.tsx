@@ -30,7 +30,7 @@ export function CtaSection() {
   };
 
   return (
-    <section ref={sectionRef} className="relative py-24 lg:py-32 overflow-hidden">
+    <section ref={sectionRef} className="relative py-24 lg:py-32 overflow-hidden bg-white">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div
           className={`relative border border-foreground transition-all duration-1000 ${
@@ -50,20 +50,20 @@ export function CtaSection() {
             <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
               {/* Left content */}
               <div className="flex-1">
-                <h2 className="text-6xl md:text-7xl lg:text-[72px] font-display tracking-tight mb-8 leading-[0.95]">
+                <h2 className="text-6xl md:text-7xl lg:text-[72px] font-display tracking-tight mb-8 leading-[0.95] text-white">
                   Ready to join
                   <br />
                   the movement?
                 </h2>
 
-                <p className="text-xl text-muted-foreground mb-12 leading-relaxed max-w-xl">
+                <p className="text-xl text-white/70 mb-12 leading-relaxed max-w-xl">
                   Become a Global Green Hero and help us create environmental change through creativity, community, and collective action worldwide.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-start gap-4">
                   <Button
                     size="lg"
-                    className="bg-foreground hover:bg-foreground/90 text-background px-8 h-14 text-base rounded-full group"
+                    className="bg-white hover:bg-white/90 text-black px-8 h-14 text-base rounded-full group"
                   >
                     Get Tickets Now
                     <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
@@ -71,13 +71,13 @@ export function CtaSection() {
                   <Button
                     size="lg"
                     variant="outline"
-                    className="h-14 px-8 text-base rounded-full border-foreground/20 hover:bg-foreground/5"
+                    className="h-14 px-8 text-base rounded-full border-white/20 hover:bg-white/5 text-black bg-white hover:bg-white/90"
                   >
                     Learn More
                   </Button>
                 </div>
 
-                <p className="text-sm text-muted-foreground mt-8 font-mono">
+                <p className="text-sm text-white/60 mt-8 font-mono">
                   Join 10,000+ Green Heroes worldwide
                 </p>
               </div>
@@ -87,7 +87,8 @@ export function CtaSection() {
                 <img
                   src="/images/bridge.png"
                   alt="Connected community of green heroes"
-                  className="w-full h-full object-contain object-bottom green-filter-medium"
+                  className="w-full h-full object-contain object-bottom"
+                  style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
                 />
               </div>
             </div>

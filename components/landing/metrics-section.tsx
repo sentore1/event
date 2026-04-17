@@ -60,8 +60,8 @@ function AnimatedNumber({ end, suffix = "", prefix = "" }: { end: number; suffix
 
   return (
     <div ref={ref} className="inline-flex items-baseline">
-      <span className="text-muted-foreground mr-1">{prefix}</span>
-      <span className="tabular-nums">
+      <span className="text-white/60 mr-1">{prefix}</span>
+      <span className="tabular-nums text-white">
         {displayValue.split("").map((char, i) => (
           <span
             key={i}
@@ -73,7 +73,7 @@ function AnimatedNumber({ end, suffix = "", prefix = "" }: { end: number; suffix
           </span>
         ))}
       </span>
-      <span className="text-muted-foreground">{suffix}</span>
+      <span className="text-white/60">{suffix}</span>
     </div>
   );
 }
@@ -239,7 +239,7 @@ export function MetricsSection() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="relative py-32 lg:py-40 overflow-hidden">
+    <section ref={sectionRef} className="relative py-32 lg:py-40 overflow-hidden bg-white">
       <GridBackground />
 
       <div className="relative z-10 max-w-[1400px] mx-auto px-6 lg:px-12">
@@ -251,17 +251,17 @@ export function MetricsSection() {
                 <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
                 ACTIVE
               </span>
-              <span className="text-sm font-mono text-muted-foreground">
+              <span className="text-sm font-mono text-white/60">
                 Global community engaged
               </span>
             </div>
 
-            <h2 className={`text-6xl md:text-7xl lg:text-[140px] font-display tracking-tight leading-[0.95] transition-all duration-1000 ${
+            <h2 className={`text-6xl md:text-7xl lg:text-[140px] font-display tracking-tight leading-[0.95] text-white transition-all duration-1000 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
               Festival
               <br />
-              <span className="text-muted-foreground">impact metrics.</span>
+              <span className="text-white/30">impact metrics.</span>
             </h2>
           </div>
         </div>
@@ -274,7 +274,8 @@ export function MetricsSection() {
             src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/real-time-graph-INFmn3u0MlUwvNPynoIhwxtPaPjxM5.png"
             alt=""
             aria-hidden="true"
-            className="w-full h-auto object-cover green-filter-medium"
+            className="w-full h-auto object-cover"
+            style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
           />
         </div>
 
@@ -290,8 +291,8 @@ export function MetricsSection() {
             <div className="mb-6">
               <DotGraph color="white" height={36} freq1={0.28} freq2={0.09} freqT={0.5} speed={0.018} baseline={0.35} amplitude={0.55} />
             </div>
-            <div className="text-lg text-foreground mb-2">{metrics[0].label}</div>
-            <div className="text-sm text-muted-foreground font-mono">{metrics[0].sublabel}</div>
+            <div className="text-lg text-white mb-2">{metrics[0].label}</div>
+            <div className="text-sm text-white/60 font-mono">{metrics[0].sublabel}</div>
           </div>
 
           {/* Metrics */}
@@ -304,8 +305,8 @@ export function MetricsSection() {
               style={{ transitionDelay: `${(index + 1) * 100}ms` }}
             >
               <div className="w-full">
-                <div className="text-sm text-muted-foreground font-mono mb-2">{metric.sublabel}</div>
-                <div className="text-base text-foreground mb-3">{metric.label}</div>
+                <div className="text-sm text-white/60 font-mono mb-2">{metric.sublabel}</div>
+                <div className="text-base text-white mb-3">{metric.label}</div>
                 <DotGraph
                   color={index === 0 ? "green" : "white"}
                   height={24}
@@ -325,14 +326,14 @@ export function MetricsSection() {
         </div>
 
         {/* Bottom ticker */}
-        <div className={`mt-16 pt-8 border-t border-foreground/10 flex flex-wrap items-center gap-x-12 gap-y-4 text-sm font-mono text-muted-foreground transition-all duration-1000 delay-500 ${
+        <div className={`mt-16 pt-8 border-t border-white/10 flex flex-wrap items-center gap-x-12 gap-y-4 text-sm font-mono text-white/60 transition-all duration-1000 delay-500 ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
           <span>Environmental Advocates</span>
           <span>Artists & Creators</span>
           <span>Community Leaders</span>
           <span>Youth Activists</span>
-          <span className="text-foreground">+50 countries united</span>
+          <span className="text-white">+50 countries united</span>
         </div>
       </div>
     </section>

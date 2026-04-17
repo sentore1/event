@@ -71,16 +71,16 @@ export function PricingSection() {
   }, []);
 
   return (
-    <section id="pricing" ref={sectionRef} className="relative py-32 lg:py-40">
+    <section id="pricing" ref={sectionRef} className="relative py-32 lg:py-40 bg-white">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         {/* Header - Dramatic offset */}
         <div className="grid lg:grid-cols-12 gap-8 mb-20">
           <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground mb-8">
-              <span className="w-12 h-px bg-foreground/30" />
+            <span className="inline-flex items-center gap-3 text-sm font-mono text-white/60 mb-8">
+              <span className="w-12 h-px bg-white/30" />
               Support
             </span>
-            <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] transition-all duration-1000 ${
+            <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-white transition-all duration-1000 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
               Invest in
@@ -97,7 +97,8 @@ export function PricingSection() {
               <img
                 src="/images/whale.png"
                 alt="Organic whale"
-                className="w-full h-full object-contain object-center green-filter-medium"
+                className="w-full h-full object-contain object-center"
+                style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
               />
             </div>
 
@@ -110,17 +111,17 @@ export function PricingSection() {
             {plans.map((plan, index) => (
               <div
                 key={plan.name}
-                className={`relative bg-background border transition-all duration-700 ${
+                className={`relative bg-black border transition-all duration-700 ${
                   plan.highlight 
-                    ? "border-foreground lg:-mx-2 lg:z-10 lg:scale-105" 
-                    : "border-foreground/10 lg:first:-mr-2 lg:last:-ml-2"
+                    ? "border-white lg:-mx-2 lg:z-10 lg:scale-105" 
+                    : "border-white/20 lg:first:-mr-2 lg:last:-ml-2"
                 } ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
                 {/* Popular badge */}
                 {plan.highlight && (
                   <div className="absolute -top-4 left-8 right-8 flex justify-center">
-                    <span className="inline-flex items-center gap-2 px-4 py-2 bg-accent text-primary text-xs font-mono uppercase tracking-widest">
+                    <span className="inline-flex items-center gap-2 px-4 py-2 bg-green-800 text-white text-xs font-mono uppercase tracking-widest rounded-3xl">
                       <Zap className="w-3 h-3" />
                       Recommended
                     </span>
@@ -129,28 +130,28 @@ export function PricingSection() {
 
                 <div className="p-8 lg:p-10">
                   {/* Plan header */}
-                  <div className="mb-8 pb-8 border-b border-foreground/10">
-                    <span className="font-mono text-xs text-muted-foreground">
+                  <div className="mb-8 pb-8 border-b border-white/10">
+                    <span className="font-mono text-xs text-white/60">
                       {String(index + 1).padStart(2, "0")}
                     </span>
-                    <h3 className="text-2xl lg:text-3xl font-display mt-2">{plan.name}</h3>
-                    <p className="text-sm text-muted-foreground mt-2">{plan.description}</p>
+                    <h3 className="text-2xl lg:text-3xl font-display mt-2 text-white">{plan.name}</h3>
+                    <p className="text-sm text-white/60 mt-2">{plan.description}</p>
                   </div>
 
                   {/* Price */}
                   <div className="mb-8">
                     {plan.price.monthly !== null ? (
                       <div className="flex items-baseline gap-2">
-                        <span className="text-5xl lg:text-6xl font-display">
+                        <span className="text-5xl lg:text-6xl font-display text-white">
                           ${isAnnual ? plan.price.annual : plan.price.monthly}
                         </span>
-                        <span className="text-muted-foreground text-sm">/month</span>
+                        <span className="text-white/60 text-sm">/month</span>
                       </div>
                     ) : (
-                      <span className="text-4xl font-display">Custom</span>
+                      <span className="text-4xl font-display text-white">Custom</span>
                     )}
                     {plan.price.monthly !== null && plan.price.monthly > 0 && (
-                      <p className="text-xs text-muted-foreground mt-2 font-mono">
+                      <p className="text-xs text-white/60 mt-2 font-mono">
                         {isAnnual ? "billed annually" : "billed monthly"}
                       </p>
                     )}
@@ -161,7 +162,7 @@ export function PricingSection() {
                     {plan.features.map((feature) => (
                       <li key={feature} className="flex items-start gap-3">
                         <Check className="w-4 h-4 text-[#eca8d6] mt-0.5 shrink-0" />
-                        <span className="text-sm text-muted-foreground">{feature}</span>
+                        <span className="text-sm text-white/70">{feature}</span>
                       </li>
                     ))}
                   </ul>
@@ -170,8 +171,8 @@ export function PricingSection() {
                   <button
                     className={`w-full py-4 flex items-center justify-center gap-2 text-sm font-medium transition-all group ${
                       plan.highlight
-                        ? "bg-foreground text-background hover:bg-foreground/90"
-                        : "border border-foreground/20 text-foreground hover:border-foreground hover:bg-foreground/5"
+                        ? "bg-white text-black hover:bg-white/90"
+                        : "border border-white/20 text-white hover:border-white hover:bg-white/5"
                     }`}
                   >
                     {plan.cta}
@@ -184,10 +185,10 @@ export function PricingSection() {
         </div>
 
         {/* Bottom note with icons */}
-        <div className={`mt-20 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 pt-12 border-t border-foreground/10 transition-all duration-1000 delay-500 ${
+        <div className={`mt-20 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 pt-12 border-t border-white/10 transition-all duration-1000 delay-500 ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
-          <div className="flex flex-wrap gap-6 text-sm text-muted-foreground">
+          <div className="flex flex-wrap gap-6 text-sm text-white/60">
             <span className="flex items-center gap-2">
               <Check className="w-4 h-4 text-[#eca8d6]" />
               Encrypted execution
@@ -201,7 +202,7 @@ export function PricingSection() {
               Multi-model routing
             </span>
           </div>
-          <a href="#" className="text-sm underline underline-offset-4 hover:text-foreground transition-colors">
+          <a href="#" className="text-sm text-white/60 underline underline-offset-4 hover:text-white transition-colors">
             Compare all features
           </a>
         </div>

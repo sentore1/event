@@ -34,14 +34,14 @@ export function InfrastructureSection() {
   }, []);
 
   return (
-    <section id="infra" ref={sectionRef} className="relative py-32 lg:py-40 overflow-hidden bg-black">
+    <section id="infra" ref={sectionRef} className="relative py-32 lg:py-40 overflow-hidden bg-white">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         {/* Header */}
         <div className="mb-20">
-          <span className={`inline-flex items-center gap-4 text-sm font-mono text-muted-foreground mb-8 transition-all duration-700 ${
+          <span className={`inline-flex items-center gap-4 text-sm font-mono text-white/60 mb-8 transition-all duration-700 ${
             isVisible ? "opacity-100" : "opacity-0"
           }`}>
-            <span className="w-12 h-px bg-foreground/20" />
+            <span className="w-12 h-px bg-white/20" />
             Global reach
           </span>
           
@@ -53,21 +53,22 @@ export function InfrastructureSection() {
               <img
                 src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/world-3i68QNWJwmO7W19ztZWbevAwJQHzYL.png"
                 alt="Global network sphere"
-                className="w-full h-full object-contain object-center green-filter-medium"
+                className="w-full h-full object-contain object-center"
+                style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
               />
             </div>
 
             {/* Titre + description empilés */}
             <div className="flex flex-col justify-center">
-              <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] transition-all duration-1000 ${
+              <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-white transition-all duration-1000 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}>
                 Worldwide
                 <br />
-                <span className="text-muted-foreground">movement.</span>
+                <span className="text-white/30">movement.</span>
               </h2>
 
-              <p className={`mt-8 text-xl text-muted-foreground leading-relaxed max-w-lg transition-all duration-1000 delay-100 ${
+              <p className={`mt-8 text-xl text-white/70 leading-relaxed max-w-lg transition-all duration-1000 delay-100 ${
                 isVisible ? "opacity-100" : "opacity-0"
               }`}>
                 Our movement spans 50+ countries with environmental advocates, artists, activists, and leaders unified in creating positive change through creativity and community action.
@@ -141,10 +142,10 @@ export function InfrastructureSection() {
             
             <div className="relative z-10">
               <div className="flex items-baseline gap-2 mb-4">
-                <span className="text-8xl lg:text-[10rem] font-display leading-none">50+</span>
-                <span className="text-2xl text-muted-foreground">countries</span>
+                <span className="text-8xl lg:text-[10rem] font-display leading-none text-white">50+</span>
+                <span className="text-2xl text-white/60">countries</span>
               </div>
-              <p className="text-muted-foreground max-w-md">Engaged communities creating environmental impact globally</p>
+              <p className="text-white/70 max-w-md">Engaged communities creating environmental impact globally</p>
             </div>
           </div>
 
@@ -153,15 +154,15 @@ export function InfrastructureSection() {
             <div className={`p-8 border border-foreground/10 bg-foreground/[0.02] transition-all duration-700 delay-100 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
-              <span className="text-5xl lg:text-6xl font-display">99.99%</span>
-              <span className="block text-sm text-muted-foreground mt-2">Uptime SLA</span>
+              <span className="text-5xl lg:text-6xl font-display text-white">99.99%</span>
+              <span className="block text-sm text-white/60 mt-2">Uptime SLA</span>
             </div>
             
             <div className={`p-8 border border-foreground/10 bg-foreground/[0.02] transition-all duration-700 delay-200 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
-              <span className="text-5xl lg:text-6xl font-display">&lt;50ms</span>
-              <span className="block text-sm text-muted-foreground mt-2">Global latency</span>
+              <span className="text-5xl lg:text-6xl font-display text-white">&lt;50ms</span>
+              <span className="block text-sm text-white/60 mt-2">Global latency</span>
             </div>
           </div>
         </div>
@@ -181,14 +182,14 @@ export function InfrastructureSection() {
             >
               <div className="flex items-center gap-2 mb-3">
                 <span className={`w-2 h-2 rounded-full transition-colors ${
-                  activeRegion === index ? "bg-[#eca8d6]" : "bg-foreground/20"
+                  activeRegion === index ? "bg-[#eca8d6]" : "bg-white/20"
                 }`} />
-                <span className="text-xs font-mono text-muted-foreground uppercase tracking-wider">
+                <span className="text-xs font-mono text-white/60 uppercase tracking-wider">
                   {region.status}
                 </span>
               </div>
-              <span className="font-medium block mb-1">{region.name}</span>
-              <span className="text-sm text-muted-foreground">{region.nodes} nodes</span>
+              <span className="font-medium block mb-1 text-white">{region.name}</span>
+              <span className="text-sm text-white/60">{region.nodes} nodes</span>
             </div>
           ))}
         </div>

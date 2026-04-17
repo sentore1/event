@@ -38,7 +38,7 @@ export function DevelopersSection() {
   }, []);
 
   return (
-    <section id="developers" ref={sectionRef} className="relative py-24 lg:py-32 overflow-hidden">
+    <section id="developers" ref={sectionRef} className="relative py-24 lg:py-32 overflow-hidden bg-white">
 
       {/* Image — absolute, bottom-right, behind all content */}
       <div
@@ -50,12 +50,15 @@ export function DevelopersSection() {
           src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Upscaled%20Image%20%2813%29-OQ2DiR3ElVsUg8kTvTL1kC5A3Q6maM.png"
           alt=""
           aria-hidden="true"
-          className="w-full h-full object-cover object-left-top green-filter-medium"
+          className="w-full h-full object-cover object-left-top"
+          style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
         />
+        {/* Green overlay */}
+        <div className="absolute inset-0 bg-green-800/20 mix-blend-multiply" />
         {/* Fade left edge */}
-        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent" />
         {/* Fade top edge */}
-        <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black via-transparent to-transparent" />
       </div>
 
       {/* All text content sits on top */}
@@ -66,14 +69,14 @@ export function DevelopersSection() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground mb-6">
-            <span className="w-8 h-px bg-foreground/30" />
+          <span className="inline-flex items-center gap-3 text-sm font-mono text-white/60 mb-6">
+            <span className="w-8 h-px bg-white/30" />
             Get Involved
           </span>
-          <h2 className="text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9]">
+          <h2 className="text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-white">
             Express yourself.
             <br />
-            <span className="text-muted-foreground">Make an impact.</span>
+            <span className="text-white/30">Make an impact.</span>
           </h2>
         </div>
 
@@ -83,7 +86,7 @@ export function DevelopersSection() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <p className="text-xl text-muted-foreground mb-12 leading-relaxed max-w-md">
+          <p className="text-xl text-white/70 mb-12 leading-relaxed max-w-md">
             A powerful SDK for building, deploying, and orchestrating AI agents. 
             Define behaviors in code or natural language.
           </p>
@@ -96,8 +99,8 @@ export function DevelopersSection() {
                 }`}
                 style={{ transitionDelay: `${index * 50 + 200}ms` }}
               >
-                <h3 className="font-medium mb-1">{feature.title}</h3>
-                <p className="text-sm text-muted-foreground">{feature.description}</p>
+                <h3 className="font-medium mb-1 text-white">{feature.title}</h3>
+                <p className="text-sm text-white/70">{feature.description}</p>
               </div>
             ))}
           </div>

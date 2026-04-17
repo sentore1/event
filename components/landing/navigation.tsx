@@ -15,43 +15,18 @@ const navLinks = [
 ];
 
 export function Navigation() {
-  const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  const [isTicketModalOpen, setIsTicketModalOpen] = useState(false);
 
   return (
-    <header
-      className={`fixed z-50 transition-all duration-500 ${
-        isScrolled 
-          ? "top-4 left-4 right-4" 
-          : "top-0 left-0 right-0"
-      }`}
-    >
-      <nav 
-        className={`mx-auto transition-all duration-500 ${
-          isScrolled || isMobileMenuOpen
-            ? "bg-background/80 backdrop-blur-xl border border-foreground/10 rounded-2xl shadow-lg max-w-[1200px]"
-            : "bg-transparent max-w-[1400px]"
-        }`}
-      >
-        <div 
-          className={`flex items-center justify-between transition-all duration-500 px-6 lg:px-8 ${
-            isScrolled ? "h-14" : "h-20"
-          }`}
-        >
+    <header className="absolute top-0 left-0 right-0 z-50">
+      <nav className="mx-auto bg-transparent max-w-[1400px]">
+        <div className="flex items-center justify-between h-20 px-6 lg:px-8">
           {/* Logo */}
           <a href="/" className="flex items-center gap-3 group">
-            <img src="/logo.png" alt="Global Green Heroes" className={`transition-all duration-500 ${isScrolled ? "h-10" : "h-12"}`} />
-            <div className={`hidden sm:flex flex-col leading-none transition-all duration-500 ${isScrolled ? "" : ""}`}>
-              <span className={`font-display font-bold tracking-tight transition-all duration-500 ${isScrolled ? "text-sm text-foreground" : "text-base text-primary"}`}>Green Heroes</span>
-              <span className={`font-mono text-[10px] transition-all duration-500 ${isScrolled ? "text-muted-foreground" : "text-accent"}`}>Festival</span>
+            <div className="flex flex-col leading-none">
+              <span className="font-display font-bold tracking-tight text-base text-white">Green Heroes</span>
+              <span className="font-mono text-[10px] text-white/70">Festival</span>
             </div>
           </a>
 
@@ -61,10 +36,10 @@ export function Navigation() {
               <a
                 key={link.name}
                 href={link.href}
-                className={`text-sm transition-colors duration-300 relative group ${isScrolled ? "text-foreground/70 hover:text-foreground" : "text-white/70 hover:text-white"}`}
+                className="text-sm text-white/70 hover:text-white relative group"
               >
                 {link.name}
-                <span className={`absolute -bottom-1 left-0 w-0 h-px transition-all duration-300 group-hover:w-full ${isScrolled ? "bg-foreground" : "bg-white"}`} />
+                <span className="absolute -bottom-1 left-0 w-0 h-px group-hover:w-full bg-white" />
               </a>
             ))}
           </div>
@@ -74,13 +49,13 @@ export function Navigation() {
             <Button
               size="sm"
               variant="outline"
-              className={`rounded-full transition-all duration-500 ${isScrolled ? "border-accent text-accent hover:bg-accent/10" : "border-primary text-primary hover:bg-primary/10"}`}
+              className="rounded-full border-primary text-primary hover:bg-primary/10"
             >
               Donate
             </Button>
             <Button
               size="sm"
-              className={`rounded-full transition-all duration-500 ${isScrolled ? "bg-primary hover:bg-primary/90 text-white px-4 h-8 text-xs" : "bg-primary hover:bg-primary/90 text-white px-6"}`}
+              className="rounded-full bg-white hover:bg-white/90 text-black px-8 h-12 text-base"
             >
               Get Tickets
             </Button>
@@ -89,7 +64,7 @@ export function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className={`md:hidden p-2 transition-colors duration-500 ${isScrolled || isMobileMenuOpen ? "text-foreground" : "text-white"}`}
+            className="md:hidden p-2 text-white"
             aria-label="Toggle menu"
           >
             {isMobileMenuOpen ? (
@@ -104,27 +79,21 @@ export function Navigation() {
       
       {/* Mobile Menu - Full Screen Overlay */}
       <div
-        className={`md:hidden fixed inset-0 bg-background z-40 transition-all duration-500 ${
+        className={`md:hidden fixed inset-0 bg-background z-40 ${
           isMobileMenuOpen 
             ? "opacity-100 pointer-events-auto" 
             : "opacity-0 pointer-events-none"
         }`}
-        style={{ top: 0 }}
       >
         <div className="flex flex-col h-full px-8 pt-28 pb-8">
           {/* Navigation Links */}
           <div className="flex-1 flex flex-col justify-center gap-8">
-            {navLinks.map((link, i) => (
+            {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className={`text-5xl font-display text-foreground hover:text-muted-foreground transition-all duration-500 ${
-                  isMobileMenuOpen 
-                    ? "opacity-100 translate-y-0" 
-                    : "opacity-0 translate-y-4"
-                }`}
-                style={{ transitionDelay: isMobileMenuOpen ? `${i * 75}ms` : "0ms" }}
+                className="text-5xl font-display text-foreground hover:text-muted-foreground"
               >
                 {link.name}
               </a>
@@ -132,13 +101,7 @@ export function Navigation() {
           </div>
           
           {/* Bottom CTAs */}
-          <div className={`flex gap-4 pt-8 border-t border-foreground/10 transition-all duration-500 ${
-            isMobileMenuOpen 
-              ? "opacity-100 translate-y-0" 
-              : "opacity-0 translate-y-4"
-          }`}
-          style={{ transitionDelay: isMobileMenuOpen ? "300ms" : "0ms" }}
-          >
+          <div className="flex gap-4 pt-8 border-t border-foreground/10">
             <Button 
               variant="outline" 
               className="flex-1 rounded-full h-14 text-base"
@@ -155,6 +118,64 @@ export function Navigation() {
           </div>
         </div>
       </div>
+      
+      {/* Floating Action Button */}
+      <button
+        onClick={() => setIsTicketModalOpen(true)}
+        className="fixed bottom-8 right-8 z-50 bg-black hover:bg-gray-900 text-white px-6 py-4 rounded-2xl shadow-2xl transition-all duration-300 hover:scale-105 flex items-center gap-3 group border border-white/20"
+      >
+        <span className="font-semibold">Get Tickets</span>
+        <svg 
+          className="w-5 h-5 transition-transform group-hover:translate-x-1" 
+          fill="none" 
+          stroke="currentColor" 
+          viewBox="0 0 24 24"
+        >
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+        </svg>
+      </button>
+
+      {/* Ticket Modal */}
+      {isTicketModalOpen && (
+        <div 
+          className="fixed inset-0 bg-black/80 backdrop-blur-sm z-[100] flex items-center justify-center p-4"
+          onClick={() => setIsTicketModalOpen(false)}
+        >
+          <div 
+            className="bg-white rounded-3xl p-8 max-w-md w-full relative"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setIsTicketModalOpen(false)}
+              className="absolute top-4 right-4 text-gray-500 hover:text-gray-700 transition-colors"
+            >
+              <X className="w-6 h-6" />
+            </button>
+            
+            <h3 className="text-2xl font-display font-bold text-gray-900 mb-2">Get Your Tickets</h3>
+            <p className="text-gray-600 mb-6">Scan the QR code to purchase tickets</p>
+            
+            <div className="bg-gray-100 p-6 rounded-2xl flex items-center justify-center mb-6">
+              <img 
+                src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://greenheroesfestival.com/tickets" 
+                alt="Ticket QR Code"
+                className="w-48 h-48"
+              />
+            </div>
+            
+            <p className="text-sm text-gray-500 text-center mb-4">
+              Or visit: <span className="font-mono text-green-600">greenheroesfestival.com/tickets</span>
+            </p>
+            
+            <button
+              onClick={() => setIsTicketModalOpen(false)}
+              className="w-full bg-black hover:bg-gray-900 text-white py-3 rounded-xl transition-colors"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      )}
     </header>
   );
 }

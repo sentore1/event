@@ -29,7 +29,6 @@ export default function Home() {
       <DevelopersSection />
       <TestimonialsSection />
       <PricingSection />
-      <QrRegistrationSection />
       <CtaSection />
       <FooterSection />
     </main>

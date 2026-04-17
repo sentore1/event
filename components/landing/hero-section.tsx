@@ -62,7 +62,7 @@ function BlurWord({ word, trigger }: { word: string; trigger: number }) {
   }, [trigger]);
 
   // gradient colours cycling across letter positions
-  const gradientColors = ["#eca8d6", "#a78bfa", "#67e8f9", "#fbbf24", "#eca8d6"];
+  const gradientColors = ["#10b981", "#34d399", "#6ee7b7", "#a7f3d0", "#10b981"];
 
   return (
     <>
@@ -120,30 +120,25 @@ export function HeroSection() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex flex-col justify-center items-start overflow-hidden bg-black">
-      {/* Background video */}
+    <section className="relative min-h-screen flex flex-col justify-center items-start overflow-hidden bg-white">
+      {/* Background forest image */}
       <div className="absolute inset-0 z-0">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          aria-hidden="true"
-          className="w-full h-full object-cover object-center opacity-80"
-        >
-          <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/bg-hero-0BnFGdr81Ifnj3WbBZoNt1KE4D5DMT.mp4" type="video/mp4" />
-        </video>
-        {/* Subtle overlay to ensure text readability on the left */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/60" />
+        <img
+          src="https://images.pexels.com/photos/7581409/pexels-photo-7581409.jpeg?auto=compress&cs=tinysrgb&w=1920"
+          alt=""
+          className="w-full h-full object-cover object-center opacity-90"
+          style={{ filter: 'brightness(1.1)' }}
+        />
+        {/* Dark overlay */}
+        <div className="absolute inset-0 bg-black/40" />
       </div>
 
       {/* Subtle grid lines */}
-      <div className="absolute inset-0 z-[2] overflow-hidden pointer-events-none opacity-20">
+      <div className="absolute inset-0 z-[2] overflow-hidden pointer-events-none opacity-10">
         {[...Array(8)].map((_, i) => (
           <div
             key={`h-${i}`}
-            className="absolute h-px bg-white/10"
+            className="absolute h-px bg-white/20"
             style={{
               top: `${12.5 * (i + 1)}%`,
               left: 0,
@@ -154,7 +149,7 @@ export function HeroSection() {
         {[...Array(12)].map((_, i) => (
           <div
             key={`v-${i}`}
-            className="absolute w-px bg-white/10"
+            className="absolute w-px bg-white/20"
             style={{
               left: `${8.33 * (i + 1)}%`,
               top: 0,
@@ -172,8 +167,8 @@ export function HeroSection() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
-          <span className="inline-flex items-center gap-3 text-sm font-mono text-white/60">
-            <span className="w-8 h-px bg-white/30" />
+          <span className="inline-flex items-center gap-3 text-sm font-mono text-white/80">
+            <span className="w-8 h-px bg-white/50" />
             Global Green Heroes Festival
           </span>
         </div>
@@ -211,7 +206,7 @@ export function HeroSection() {
           ].map((stat) => (
             <div key={stat.label} className="flex flex-col gap-2">
               <span className="text-3xl lg:text-4xl font-display text-white">{stat.value}</span>
-              <span className="text-xs text-white/50 leading-tight">
+              <span className="text-xs text-white/60 leading-tight">
                 {stat.label}
               </span>
             </div>
