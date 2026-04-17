@@ -76,11 +76,11 @@ export function PricingSection() {
         {/* Header - Dramatic offset */}
         <div className="grid lg:grid-cols-12 gap-8 mb-20">
           <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-3 text-sm font-mono text-white/60 mb-8">
-              <span className="w-12 h-px bg-white/30" />
+            <span className="inline-flex items-center gap-3 text-sm font-mono text-black/60 mb-8">
+              <span className="w-12 h-px bg-black/30" />
               Support
             </span>
-            <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-white transition-all duration-1000 ${
+            <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-black transition-all duration-1000 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
               Invest in
@@ -95,10 +95,9 @@ export function PricingSection() {
               isVisible ? "opacity-100" : "opacity-0"
             }`}>
               <img
-                src="/images/whale.png"
+                src="/other images/tree png (2).png"
                 alt="Organic whale"
                 className="w-full h-full object-contain object-center"
-                style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
               />
             </div>
 
@@ -108,10 +107,12 @@ export function PricingSection() {
         {/* Pricing cards - Horizontal layout with overlap */}
         <div className="relative">
           <div className="grid lg:grid-cols-3 gap-4 lg:gap-0">
-            {plans.map((plan, index) => (
+            {plans.map((plan, index) => {
+              const greenShades = ['bg-green-800', 'bg-green-900', 'bg-emerald-900'];
+              return (
               <div
                 key={plan.name}
-                className={`relative bg-black border transition-all duration-700 ${
+                className={`relative ${greenShades[index]} border transition-all duration-700 ${
                   plan.highlight 
                     ? "border-white lg:-mx-2 lg:z-10 lg:scale-105" 
                     : "border-white/20 lg:first:-mr-2 lg:last:-ml-2"
@@ -161,7 +162,7 @@ export function PricingSection() {
                   <ul className="space-y-3 mb-10">
                     {plan.features.map((feature) => (
                       <li key={feature} className="flex items-start gap-3">
-                        <Check className="w-4 h-4 text-[#eca8d6] mt-0.5 shrink-0" />
+                        <Check className="w-4 h-4 text-white mt-0.5 shrink-0" />
                         <span className="text-sm text-white/70">{feature}</span>
                       </li>
                     ))}
@@ -180,7 +181,8 @@ export function PricingSection() {
                   </button>
                 </div>
               </div>
-            ))}
+            );
+            })}
           </div>
         </div>
 
@@ -190,15 +192,15 @@ export function PricingSection() {
         }`}>
           <div className="flex flex-wrap gap-6 text-sm text-white/60">
             <span className="flex items-center gap-2">
-              <Check className="w-4 h-4 text-[#eca8d6]" />
+              <Check className="w-4 h-4 text-white" />
               Encrypted execution
             </span>
             <span className="flex items-center gap-2">
-              <Check className="w-4 h-4 text-[#eca8d6]" />
+              <Check className="w-4 h-4 text-white" />
               Full audit logs
             </span>
             <span className="flex items-center gap-2">
-              <Check className="w-4 h-4 text-[#eca8d6]" />
+              <Check className="w-4 h-4 text-white" />
               Multi-model routing
             </span>
           </div>

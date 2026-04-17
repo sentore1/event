@@ -51,12 +51,12 @@ const featuredHomes = [
 
 export default function GreenAtHomePage() {
   return (
-    <main className="min-h-screen bg-black">
+    <main className="min-h-screen bg-white">
       <Navigation />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6 lg:px-12 bg-black">
-        <div className="max-w-[1200px] mx-auto text-white">
+      <section className="pt-32 pb-20 px-6 lg:px-12 bg-white">
+        <div className="max-w-[1200px] mx-auto text-black">
           <div className="mb-16">
             <span className="inline-flex items-center gap-3 text-sm font-mono text-accent mb-6">
               <span className="w-12 h-px bg-accent" />
@@ -69,20 +69,20 @@ export default function GreenAtHomePage() {
               Environmental change does not only happen in big conferences or global summits. It begins in our kitchens, gardens, balconies, rooftops, and backyards.
             </p>
             
-            <div className="bg-white/10 border border-white/20 rounded-xl p-6 backdrop-blur-sm">
+            <div className="bg-black/10 border border-black/20 rounded-xl p-6 backdrop-blur-sm">
               <p className="text-lg font-semibold mb-2">The Challenge</p>
-              <p className="text-white/90">
+              <p className="text-black/90">
                 <span className="font-semibold">The planet does not need a few people doing sustainability perfectly. It needs millions of people doing it imperfectly but consistently.</span> Start where you are. Start with what you have. Start at home.
               </p>
             </div>
           </div>
 
           {/* Video Section */}
-          <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 lg:p-12 border border-white/20">
-            <div className="flex items-center justify-center h-64 bg-white/5 rounded-xl cursor-pointer group hover:bg-white/10 transition-all">
+          <div className="bg-black/10 backdrop-blur-sm rounded-2xl p-8 lg:p-12 border border-black/20">
+            <div className="flex items-center justify-center h-64 bg-black/5 rounded-xl cursor-pointer group hover:bg-black/10 transition-all">
               <div className="text-center">
                 <PlayCircle className="w-16 h-16 text-accent mx-auto mb-4 group-hover:scale-110 transition-transform" />
-                <p className="text-white/80">Play Tutorial Video</p>
+                <p className="text-black/80">Play Tutorial Video</p>
               </div>
             </div>
           </div>
@@ -90,7 +90,7 @@ export default function GreenAtHomePage() {
       </section>
 
       {/* How to Participate */}
-      <section className="py-20 px-6 lg:px-12 bg-black">
+      <section className="py-20 px-6 lg:px-12 bg-white">
         <div className="max-w-[1200px] mx-auto">
           <h2 className="text-4xl font-display mb-16">Participating is Simple</h2>
           
@@ -142,7 +142,7 @@ export default function GreenAtHomePage() {
       </section>
 
       {/* Impact Counter */}
-      <section className="py-20 px-6 lg:px-12 bg-black">
+      <section className="py-20 px-6 lg:px-12 bg-white">
         <div className="max-w-[1200px] mx-auto">
           <h2 className="text-4xl font-display mb-16">Movement Impact</h2>
           

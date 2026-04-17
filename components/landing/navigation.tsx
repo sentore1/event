@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 
@@ -11,10 +12,11 @@ const navLinks = [
   { name: "Art Forum",     href: "/art-forum"      },
   { name: "Awards",        href: "/awards"         },
   { name: "Museum",        href: "/museum"         },
-  { name: "Blog",          href: "/blog"           },
 ];
 
 export function Navigation() {
+  const pathname = usePathname();
+  const isLandingPage = pathname === "/";
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isTicketModalOpen, setIsTicketModalOpen] = useState(false);
 
@@ -25,8 +27,8 @@ export function Navigation() {
           {/* Logo */}
           <a href="/" className="flex items-center gap-3 group">
             <div className="flex flex-col leading-none">
-              <span className="font-display font-bold tracking-tight text-base text-white">Green Heroes</span>
-              <span className="font-mono text-[10px] text-white/70">Festival</span>
+              <span className={`font-display font-bold tracking-tight text-base ${isLandingPage ? 'text-white' : 'text-black'}`}>Global Green Heroes</span>
+              <span className={`font-mono text-[10px] ${isLandingPage ? 'text-white/70' : 'text-black/70'}`}>Festival</span>
             </div>
           </a>
 
@@ -36,10 +38,10 @@ export function Navigation() {
               <a
                 key={link.name}
                 href={link.href}
-                className="text-sm text-white/70 hover:text-white relative group"
+                className={`text-sm relative group ${isLandingPage ? 'text-white/70 hover:text-white' : 'text-black/70 hover:text-black'}`}
               >
                 {link.name}
-                <span className="absolute -bottom-1 left-0 w-0 h-px group-hover:w-full bg-white" />
+                <span className={`absolute -bottom-1 left-0 w-0 h-px group-hover:w-full ${isLandingPage ? 'bg-white' : 'bg-black'}`} />
               </a>
             ))}
           </div>
@@ -55,7 +57,7 @@ export function Navigation() {
             </Button>
             <Button
               size="sm"
-              className="rounded-full bg-white hover:bg-white/90 text-black px-8 h-12 text-base"
+              className={`rounded-full px-8 h-12 text-base ${isLandingPage ? 'bg-white hover:bg-white/90 text-black' : 'bg-black hover:bg-black/90 text-white'}`}
             >
               Get Tickets
             </Button>
@@ -64,7 +66,7 @@ export function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden p-2 text-white"
+            className={`md:hidden p-2 ${isLandingPage ? 'text-white' : 'text-black'}`}
             aria-label="Toggle menu"
           >
             {isMobileMenuOpen ? (

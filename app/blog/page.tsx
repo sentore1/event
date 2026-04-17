@@ -72,11 +72,11 @@ const categories = [
 
 export default function BlogPage() {
   return (
-    <main className="min-h-screen bg-black">
+    <main className="min-h-screen bg-white">
       <Navigation />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6 lg:px-12 bg-black">
+      <section className="pt-32 pb-20 px-6 lg:px-12 bg-white">
         <div className="max-w-[1200px] mx-auto">
           <div className="mb-16">
             <span className="inline-flex items-center gap-3 text-sm font-mono text-primary mb-6">
@@ -104,7 +104,7 @@ export default function BlogPage() {
       </section>
 
       {/* Categories */}
-      <section className="py-8 px-6 lg:px-12 border-b border-foreground/10 bg-card/30">
+      <section className="py-8 px-6 lg:px-12 border-b border-foreground/10 bg-white">
         <div className="max-w-[1200px] mx-auto">
           <div className="flex flex-wrap gap-3">
             {categories.map((category) => (

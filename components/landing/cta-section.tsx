@@ -50,13 +50,13 @@ export function CtaSection() {
             <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
               {/* Left content */}
               <div className="flex-1">
-                <h2 className="text-6xl md:text-7xl lg:text-[72px] font-display tracking-tight mb-8 leading-[0.95] text-white">
+                <h2 className="text-6xl md:text-7xl lg:text-[72px] font-display tracking-tight mb-8 leading-[0.95] text-black">
                   Ready to join
                   <br />
                   the movement?
                 </h2>
 
-                <p className="text-xl text-white/70 mb-12 leading-relaxed max-w-xl">
+                <p className="text-xl text-black/70 mb-12 leading-relaxed max-w-xl">
                   Become a Global Green Hero and help us create environmental change through creativity, community, and collective action worldwide.
                 </p>
 
@@ -77,7 +77,7 @@ export function CtaSection() {
                   </Button>
                 </div>
 
-                <p className="text-sm text-white/60 mt-8 font-mono">
+                <p className="text-sm text-black/60 mt-8 font-mono">
                   Join 10,000+ Green Heroes worldwide
                 </p>
               </div>
@@ -85,10 +85,9 @@ export function CtaSection() {
               {/* Right image */}
               <div className="hidden lg:flex items-end justify-center w-[600px] h-[650px] -mr-16">
                 <img
-                  src="/images/bridge.png"
+                  src="/other images/deep forest.jpg"
                   alt="Connected community of green heroes"
                   className="w-full h-full object-contain object-bottom"
-                  style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
                 />
               </div>
             </div>

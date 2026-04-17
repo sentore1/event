@@ -14,7 +14,7 @@ export function CountdownSection() {
 
   useEffect(() => {
     const calculateTimeLeft = () => {
-      const eventDate = new Date("2026-06-05").getTime();
+      const eventDate = new Date("2026-10-23").getTime();
       const now = new Date().getTime();
       const difference = eventDate - now;
 
@@ -35,53 +35,58 @@ export function CountdownSection() {
   }, []);
 
   return (
-    <section className="relative py-24 lg:py-32 overflow-hidden bg-white">
+    <section className="relative py-16 lg:py-24 overflow-hidden bg-white">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div className="flex flex-col items-center justify-center text-center">
-          <h2 className="text-5xl md:text-6xl lg:text-7xl font-display mb-6 text-black">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-black/5 text-black rounded-full text-[10px] font-mono mb-6 uppercase tracking-widest">
+            <span className="w-1.5 h-1.5 rounded-full bg-green-600 animate-pulse" />
+            October 23, 2026
+          </span>
+
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-display mb-16 text-black max-w-3xl leading-tight">
             Global Green Heroes Festival 2026
           </h2>
 
-          <span className="inline-flex items-center gap-2 px-4 py-2 bg-black/10 text-black rounded-full text-sm font-mono mb-12">
-            <span className="w-2 h-2 rounded-full bg-black animate-pulse" />
-            Festival Countdown
-          </span>
-
-          <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-12">
+          <div className="grid grid-cols-4 gap-4 md:gap-8 lg:gap-16 mb-16 w-full max-w-4xl">
             {[
               { label: "Days", value: timeLeft.days },
               { label: "Hours", value: timeLeft.hours },
               { label: "Minutes", value: timeLeft.minutes },
               { label: "Seconds", value: timeLeft.seconds },
-            ].map((item) => (
+            ].map((item, index) => (
               <div
                 key={item.label}
-                className="flex flex-col items-center justify-center min-w-[140px] md:min-w-[180px] p-8 md:p-10 bg-black/10 backdrop-blur-sm rounded-3xl border border-black/20 hover:border-accent hover:bg-black/15 transition-all duration-300 hover:scale-105"
+                className="flex flex-col items-center justify-center relative"
               >
-                <div className="text-5xl md:text-6xl lg:text-7xl font-display text-black font-bold mb-3">
+                <div className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-display text-black font-bold mb-3 tabular-nums">
                   {String(item.value).padStart(2, "0")}
                 </div>
-                <div className="text-xs md:text-sm font-mono text-black/60 uppercase tracking-wider">
+                <div className="text-xs md:text-sm font-mono text-black/50 uppercase tracking-widest">
                   {item.label}
                 </div>
+                {index < 3 && (
+                  <div className="hidden md:block absolute -right-4 lg:-right-8 top-1/2 -translate-y-1/2 text-3xl lg:text-4xl text-black/20 font-light">
+                    :
+                  </div>
+                )}
               </div>
             ))}
           </div>
 
-          <p className="text-base md:text-lg text-black/70 max-w-3xl mb-10">
-            Join thousands of environmental advocates, artists, and leaders worldwide for the most impactful festival celebration of creativity and sustainability.
+          <p className="text-base md:text-lg text-black/60 max-w-2xl mb-10 leading-relaxed">
+            Join thousands of environmental advocates, artists, and leaders worldwide for the most impactful celebration of creativity and sustainability.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
             <a
               href="/green-at-home"
-              className="px-8 py-3 bg-black text-white font-semibold rounded-full hover:bg-gray-900 transition-colors border border-black/20"
+              className="px-8 py-4 bg-black text-white font-medium rounded-full hover:bg-gray-900 transition-all hover:scale-105"
             >
               Get Early Access
             </a>
             <a
               href="/support"
-              className="px-8 py-3 border border-black/30 text-black font-semibold rounded-full hover:bg-black/10 hover:border-black/50 transition-colors"
+              className="px-8 py-4 border-2 border-black/20 text-black font-medium rounded-full hover:bg-black/5 hover:border-black/40 transition-all"
             >
               Learn More
             </a>

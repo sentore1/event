@@ -51,20 +51,20 @@ const youthPrograms = [
 
 export default function ArtForumPage() {
   return (
-    <main className="min-h-screen bg-black text-white">
+    <main className="min-h-screen bg-white text-black">
       <Navigation />
       
       <section className="pt-32 pb-20 px-6">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-white">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-black">
             Art for Green Initiative Forum
           </h1>
-          <p className="text-xl text-white/70 mb-12">
+          <p className="text-xl text-black/70 mb-12">
             Where Creativity Meets Environmental Action
           </p>
           
-          <div className="border border-white/20 rounded-lg p-8 mb-12">
-            <p className="text-white/80 leading-relaxed">
+          <div className="border border-black/20 rounded-lg p-8 mb-12">
+            <p className="text-black/80 leading-relaxed">
               The Art for Green Initiative Forum brings together artists, environmental advocates, youth, innovators, and communities to explore how creativity can drive environmental awareness and sustainable change.
             </p>
           </div>
@@ -73,16 +73,16 @@ export default function ArtForumPage() {
 
       <section className="py-20 px-6">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold mb-8 text-white">Why Art for Green?</h2>
-          <p className="text-white/70 mb-12">
+          <h2 className="text-4xl font-bold mb-8 text-black">Why Art for Green?</h2>
+          <p className="text-black/70 mb-12">
             Art has the power to inspire emotions, shape culture, and influence behavior.
           </p>
           
           <div className="grid md:grid-cols-2 gap-4">
             {whyArtForGreen.map((item) => (
-              <div key={item.title} className="border border-white/20 rounded-lg p-6 hover:border-white/40 transition-colors">
-                <h3 className="text-lg font-semibold mb-2 text-white">{item.title}</h3>
-                <p className="text-white/60 text-sm">{item.description}</p>
+              <div key={item.title} className="border border-black/20 rounded-lg p-6 hover:border-black/40 transition-colors">
+                <h3 className="text-lg font-semibold mb-2 text-black">{item.title}</h3>
+                <p className="text-black/60 text-sm">{item.description}</p>
               </div>
             ))}
           </div>
@@ -91,26 +91,26 @@ export default function ArtForumPage() {
 
       <section className="py-20 px-6">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold mb-4 text-white">June 5 – World Environment Day</h2>
-          <p className="text-white/70 mb-12">
+          <h2 className="text-4xl font-bold mb-4 text-black">June 5 – World Environment Day</h2>
+          <p className="text-black/70 mb-12">
             Each year on June 5, the Art for Green Initiative Forum hosts a special gathering bringing together artists, youth leaders, environmental organizations, and the public.
           </p>
 
           <div className="grid md:grid-cols-2 gap-4 mb-12">
             {forumActivities.map((activity) => (
-              <div key={activity.title} className="border border-white/20 rounded-lg p-6">
-                <h3 className="text-lg font-semibold mb-2 text-white">{activity.title}</h3>
-                <p className="text-white/60 text-sm">{activity.description}</p>
+              <div key={activity.title} className="border border-black/20 rounded-lg p-6">
+                <h3 className="text-lg font-semibold mb-2 text-black">{activity.title}</h3>
+                <p className="text-black/60 text-sm">{activity.description}</p>
               </div>
             ))}
           </div>
 
-          <div className="border border-white/20 rounded-lg p-8 text-center">
-            <h3 className="text-2xl font-bold mb-4 text-white">Participate in the Forum</h3>
-            <p className="text-white/70 mb-6">
+          <div className="border border-black/20 rounded-lg p-8 text-center">
+            <h3 className="text-2xl font-bold mb-4 text-black">Participate in the Forum</h3>
+            <p className="text-black/70 mb-6">
               The Art for Green Initiative Forum welcomes everyone who believes in the power of creativity to protect the planet.
             </p>
-            <Button className="bg-white text-black hover:bg-white/90">
+            <Button className="bg-black text-white hover:bg-black/90">
               Get Tickets
             </Button>
           </div>
@@ -119,16 +119,16 @@ export default function ArtForumPage() {
 
       <section className="py-20 px-6">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold mb-4 text-white">Year-Round Youth Outreach</h2>
-          <p className="text-white/70 mb-12">
+          <h2 className="text-4xl font-bold mb-4 text-black">Year-Round Youth Outreach</h2>
+          <p className="text-black/70 mb-12">
             Beyond the annual event, the Art for Green Initiative Forum operates as an ongoing outreach initiative dedicated to engaging young people.
           </p>
 
           <div className="grid md:grid-cols-3 gap-4">
             {youthPrograms.map((program) => (
-              <div key={program.title} className="border border-white/20 rounded-lg p-6">
-                <h3 className="text-lg font-semibold mb-2 text-white">{program.title}</h3>
-                <p className="text-white/60 text-sm">{program.description}</p>
+              <div key={program.title} className="border border-black/20 rounded-lg p-6">
+                <h3 className="text-lg font-semibold mb-2 text-black">{program.title}</h3>
+                <p className="text-black/60 text-sm">{program.description}</p>
               </div>
             ))}
           </div>
@@ -137,8 +137,8 @@ export default function ArtForumPage() {
 
       <section className="py-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold mb-6 text-white">Ready to Join the Movement?</h2>
-          <p className="text-white/70 mb-8">
+          <h2 className="text-4xl font-bold mb-6 text-black">Ready to Join the Movement?</h2>
+          <p className="text-black/70 mb-8">
             Whether you are an artist, youth leader, student, or organization, your creativity can inspire environmental change.
           </p>
           <Button className="bg-white text-black hover:bg-white/90">

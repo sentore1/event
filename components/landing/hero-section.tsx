@@ -124,7 +124,7 @@ export function HeroSection() {
       {/* Background forest image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.pexels.com/photos/7581409/pexels-photo-7581409.jpeg?auto=compress&cs=tinysrgb&w=1920"
+          src="/other images/forest image for the hero section.jpg"
           alt=""
           className="w-full h-full object-cover object-center opacity-90"
           style={{ filter: 'brightness(1.1)' }}

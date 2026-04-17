@@ -105,7 +105,7 @@ function ParticleVisualization() {
 
         ctx.beginPath();
         ctx.arc(x, y, p.radius + pulse * 0.8, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(0, 0, 0, ${alpha})`;;
+        ctx.fillStyle = `rgba(34, 197, 94, ${alpha})`;
         ctx.fill();
       });
 
@@ -212,15 +212,12 @@ export function FeaturesSection() {
             {/* Right: image */}
             <div className="hidden lg:block relative w-[42%] shrink-0 overflow-hidden">
               <img
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Upscaled%20Image%20%2812%29-ng3RrNnsPMJ5CrtOjcPTmhHg01W11q.png"
+                src="/other images/valley and other forest image.jpg"
                 alt=""
                 aria-hidden="true"
                 className="absolute inset-0 w-full h-full object-cover object-center"
-                style={{ transform: "scaleX(-1)", filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
               />
-              {/* Green overlay */}
-              <div className="absolute inset-0 bg-green-800/20 mix-blend-multiply" />
-              {/* Fade left edge into black */}
+              {/* Fade left edge into white */}
               <div className="absolute inset-0 bg-gradient-to-r from-white via-transparent to-transparent" />
             </div>
           </div>

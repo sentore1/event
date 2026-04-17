@@ -13,7 +13,6 @@ const footerLinks = {
   Initiatives: [
     { name: "Awards", href: "/awards" },
     { name: "Museum", href: "/museum" },
-    { name: "Blog", href: "/blog" },
     { name: "Green Heroes Club", href: "#" },
   ],
   About: [
@@ -100,10 +99,10 @@ export function FooterSection() {
           <h2 className="text-6xl md:text-7xl lg:text-[96px] font-display tracking-tight leading-[0.9] mb-12">
             Green Heroes
             <br />
-            <span className="text-white/30">Festival</span>
+            <span className="text-black/30">Festival</span>
           </h2>
           
-          <p className="text-xl text-white/60 max-w-2xl">
+          <p className="text-xl text-black/60 max-w-2xl">
             A cultural and environmental movement promoting conservation, sustainability, and creative action toward a greener planet.
           </p>
         </div>
@@ -112,13 +111,13 @@ export function FooterSection() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-12 mb-20">
           {Object.entries(footerLinks).map(([title, links]) => (
             <div key={title}>
-              <h3 className="text-sm font-mono text-white/40 mb-6 uppercase tracking-wider">{title}</h3>
+              <h3 className="text-sm font-mono text-black/40 mb-6 uppercase tracking-wider">{title}</h3>
               <ul className="space-y-3">
                 {links.map((link) => (
                   <li key={link.name}>
                     <a
                       href={link.href}
-                      className="text-white/70 hover:text-white transition-colors"
+                      className="text-black/70 hover:text-black transition-colors"
                     >
                       {link.name}
                     </a>
@@ -130,8 +129,8 @@ export function FooterSection() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-6">
-          <p className="text-sm text-white/40">
+        <div className="pt-8 border-t border-black/10 flex flex-col md:flex-row items-center justify-between gap-6">
+          <p className="text-sm text-black/40">
             &copy; 2026 Global Green Heroes Festival
           </p>
 
@@ -140,7 +139,7 @@ export function FooterSection() {
               <a
                 key={link.name}
                 href={link.href}
-                className="text-sm text-white/60 hover:text-white transition-colors"
+                className="text-sm text-black/60 hover:text-black transition-colors"
               >
                 {link.name}
               </a>

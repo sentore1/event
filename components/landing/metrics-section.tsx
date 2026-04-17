@@ -60,8 +60,8 @@ function AnimatedNumber({ end, suffix = "", prefix = "" }: { end: number; suffix
 
   return (
     <div ref={ref} className="inline-flex items-baseline">
-      <span className="text-white/60 mr-1">{prefix}</span>
-      <span className="tabular-nums text-white">
+      <span className="text-black/60 mr-1">{prefix}</span>
+      <span className="tabular-nums text-black">
         {displayValue.split("").map((char, i) => (
           <span
             key={i}
@@ -73,7 +73,7 @@ function AnimatedNumber({ end, suffix = "", prefix = "" }: { end: number; suffix
           </span>
         ))}
       </span>
-      <span className="text-white/60">{suffix}</span>
+      <span className="text-black/60">{suffix}</span>
     </div>
   );
 }
@@ -195,8 +195,8 @@ function DotGraph({
         ctx.beginPath();
         ctx.arc(x, dotY, r, 0, Math.PI * 2);
         ctx.fillStyle = color === "green"
-          ? `rgba(236, 168, 214, ${alpha})`
-          : `rgba(255, 255, 255, ${alpha})`;
+          ? `rgba(34, 197, 94, ${alpha})`
+          : `rgba(34, 197, 94, ${alpha})`;
         ctx.fill();
       }
 
@@ -251,36 +251,37 @@ export function MetricsSection() {
                 <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
                 ACTIVE
               </span>
-              <span className="text-sm font-mono text-white/60">
+              <span className="text-sm font-mono text-black/60">
                 Global community engaged
               </span>
             </div>
 
-            <h2 className={`text-6xl md:text-7xl lg:text-[140px] font-display tracking-tight leading-[0.95] text-white transition-all duration-1000 ${
+            <h2 className={`text-6xl md:text-7xl lg:text-[140px] font-display tracking-tight leading-[0.95] text-black transition-all duration-1000 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
               Festival
               <br />
-              <span className="text-white/30">impact metrics.</span>
+              <span className="text-black/30">impact metrics.</span>
             </h2>
           </div>
         </div>
 
         {/* Organic graph image */}
-        <div className={`w-full mb-0 transition-all duration-1000 delay-200 ${
+        <div className={`w-full mb-0 relative transition-all duration-1000 delay-200 h-[400px] overflow-hidden sticky top-0 ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
           <img
-            src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/real-time-graph-INFmn3u0MlUwvNPynoIhwxtPaPjxM5.png"
+            src="/other images/morining forest.jpg"
             alt=""
             aria-hidden="true"
-            className="w-full h-auto object-cover"
-            style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
+            className="w-full h-full object-cover"
           />
+          {/* Dark overlay */}
+          <div className="absolute inset-0 bg-black/40" />
         </div>
 
         {/* Metrics grid */}
-        <div className="grid lg:grid-cols-3 gap-6">
+        <div className="grid lg:grid-cols-3 gap-6 relative z-10 bg-white pt-6">
           {/* Large metric */}
           <div className={`lg:col-span-1 bg-foreground/[0.02] border border-foreground/10 p-10 lg:p-14 transition-all duration-700 ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
@@ -289,10 +290,10 @@ export function MetricsSection() {
               <AnimatedNumber end={metrics[0].value} suffix={metrics[0].suffix} prefix={metrics[0].prefix} />
             </div>
             <div className="mb-6">
-              <DotGraph color="white" height={36} freq1={0.28} freq2={0.09} freqT={0.5} speed={0.018} baseline={0.35} amplitude={0.55} />
+              <DotGraph color="green" height={36} freq1={0.28} freq2={0.09} freqT={0.5} speed={0.018} baseline={0.35} amplitude={0.55} />
             </div>
-            <div className="text-lg text-white mb-2">{metrics[0].label}</div>
-            <div className="text-sm text-white/60 font-mono">{metrics[0].sublabel}</div>
+            <div className="text-lg text-black mb-2">{metrics[0].label}</div>
+            <div className="text-sm text-black/60 font-mono">{metrics[0].sublabel}</div>
           </div>
 
           {/* Metrics */}
@@ -305,8 +306,8 @@ export function MetricsSection() {
               style={{ transitionDelay: `${(index + 1) * 100}ms` }}
             >
               <div className="w-full">
-                <div className="text-sm text-white/60 font-mono mb-2">{metric.sublabel}</div>
-                <div className="text-base text-white mb-3">{metric.label}</div>
+                <div className="text-sm text-black/60 font-mono mb-2">{metric.sublabel}</div>
+                <div className="text-base text-black mb-3">{metric.label}</div>
                 <DotGraph
                   color={index === 0 ? "green" : "white"}
                   height={24}
@@ -326,14 +327,14 @@ export function MetricsSection() {
         </div>
 
         {/* Bottom ticker */}
-        <div className={`mt-16 pt-8 border-t border-white/10 flex flex-wrap items-center gap-x-12 gap-y-4 text-sm font-mono text-white/60 transition-all duration-1000 delay-500 ${
+        <div className={`mt-16 pt-8 border-t border-black/10 flex flex-wrap items-center gap-x-12 gap-y-4 text-sm font-mono text-black/60 transition-all duration-1000 delay-500 ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
           <span>Environmental Advocates</span>
           <span>Artists & Creators</span>
           <span>Community Leaders</span>
           <span>Youth Activists</span>
-          <span className="text-white">+50 countries united</span>
+          <span className="text-black">+50 countries united</span>
         </div>
       </div>
     </section>

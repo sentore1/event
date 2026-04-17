@@ -38,10 +38,10 @@ export function InfrastructureSection() {
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         {/* Header */}
         <div className="mb-20">
-          <span className={`inline-flex items-center gap-4 text-sm font-mono text-white/60 mb-8 transition-all duration-700 ${
+          <span className={`inline-flex items-center gap-4 text-sm font-mono text-black/60 mb-8 transition-all duration-700 ${
             isVisible ? "opacity-100" : "opacity-0"
           }`}>
-            <span className="w-12 h-px bg-white/20" />
+            <span className="w-12 h-px bg-black/20" />
             Global reach
           </span>
           
@@ -51,24 +51,23 @@ export function InfrastructureSection() {
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
               <img
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/world-3i68QNWJwmO7W19ztZWbevAwJQHzYL.png"
+                src="/other images/tree png.png"
                 alt="Global network sphere"
                 className="w-full h-full object-contain object-center"
-                style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
               />
             </div>
 
             {/* Titre + description empilés */}
             <div className="flex flex-col justify-center">
-              <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-white transition-all duration-1000 ${
+              <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-black transition-all duration-1000 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}>
                 Worldwide
                 <br />
-                <span className="text-white/30">movement.</span>
+                <span className="text-black/30">movement.</span>
               </h2>
 
-              <p className={`mt-8 text-xl text-white/70 leading-relaxed max-w-lg transition-all duration-1000 delay-100 ${
+              <p className={`mt-8 text-xl text-black/70 leading-relaxed max-w-lg transition-all duration-1000 delay-100 ${
                 isVisible ? "opacity-100" : "opacity-0"
               }`}>
                 Our movement spans 50+ countries with environmental advocates, artists, activists, and leaders unified in creating positive change through creativity and community action.
@@ -99,7 +98,7 @@ export function InfrastructureSection() {
                       100% { stroke-dashoffset: 0; opacity: 0; }
                     }
                     .connecting-line {
-                      stroke: #eca8d6;
+                      stroke: #22c55e;
                       stroke-width: 1.2;
                       fill: none;
                       stroke-dasharray: 1000;
@@ -130,7 +129,7 @@ export function InfrastructureSection() {
               {[...Array(20)].map((_, i) => (
                 <div
                   key={i}
-                  className="absolute w-1.5 h-1.5 rounded-full bg-[#eca8d6]"
+                  className="absolute w-1.5 h-1.5 rounded-full bg-green-500"
                   style={{
                     left: `${10 + (i % 5) * 20}%`,
                     top: `${10 + Math.floor(i / 5) * 25}%`,
@@ -142,10 +141,10 @@ export function InfrastructureSection() {
             
             <div className="relative z-10">
               <div className="flex items-baseline gap-2 mb-4">
-                <span className="text-8xl lg:text-[10rem] font-display leading-none text-white">50+</span>
-                <span className="text-2xl text-white/60">countries</span>
+                <span className="text-8xl lg:text-[10rem] font-display leading-none text-black">50+</span>
+                <span className="text-2xl text-black/60">countries</span>
               </div>
-              <p className="text-white/70 max-w-md">Engaged communities creating environmental impact globally</p>
+              <p className="text-black/70 max-w-md">Engaged communities creating environmental impact globally</p>
             </div>
           </div>
 
@@ -154,15 +153,15 @@ export function InfrastructureSection() {
             <div className={`p-8 border border-foreground/10 bg-foreground/[0.02] transition-all duration-700 delay-100 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
-              <span className="text-5xl lg:text-6xl font-display text-white">99.99%</span>
-              <span className="block text-sm text-white/60 mt-2">Uptime SLA</span>
+              <span className="text-5xl lg:text-6xl font-display text-black">99.99%</span>
+              <span className="block text-sm text-black/60 mt-2">Uptime SLA</span>
             </div>
             
             <div className={`p-8 border border-foreground/10 bg-foreground/[0.02] transition-all duration-700 delay-200 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
-              <span className="text-5xl lg:text-6xl font-display text-white">&lt;50ms</span>
-              <span className="block text-sm text-white/60 mt-2">Global latency</span>
+              <span className="text-5xl lg:text-6xl font-display text-black">&lt;50ms</span>
+              <span className="block text-sm text-black/60 mt-2">Global latency</span>
             </div>
           </div>
         </div>
@@ -182,14 +181,14 @@ export function InfrastructureSection() {
             >
               <div className="flex items-center gap-2 mb-3">
                 <span className={`w-2 h-2 rounded-full transition-colors ${
-                  activeRegion === index ? "bg-[#eca8d6]" : "bg-white/20"
+                  activeRegion === index ? "bg-green-500" : "bg-black/20"
                 }`} />
-                <span className="text-xs font-mono text-white/60 uppercase tracking-wider">
+                <span className="text-xs font-mono text-black/60 uppercase tracking-wider">
                   {region.status}
                 </span>
               </div>
-              <span className="font-medium block mb-1 text-white">{region.name}</span>
-              <span className="text-sm text-white/60">{region.nodes} nodes</span>
+              <span className="font-medium block mb-1 text-black">{region.name}</span>
+              <span className="text-sm text-black/60">{region.nodes} nodes</span>
             </div>
           ))}
         </div>

@@ -8,25 +8,25 @@ const securityFeatures = [
     icon: Shield,
     title: "Safe spaces",
     description: "Protected environments for all participants and discussions.",
-    image: "/images/shield.png",
+    image: "/other images/woman planting a tree.jpeg",
   },
   {
     icon: Lock,
     title: "Data privacy",
     description: "Your information protected and never shared without consent.",
-    image: "/images/encrypted.jpg",
+    image: "/other images/man planting tree.jpeg",
   },
   {
     icon: Eye,
     title: "Transparent operations",
     description: "Clear communication and accountability in everything we do.",
-    image: "/images/audit.jpg",
+    image: "/other images/planting tree.jpeg",
   },
   {
     icon: FileCheck,
     title: "Community guidelines",
     description: "Sustainable and respectful practices across all initiatives.",
-    image: "/images/permissions.jpg",
+    image: "/other images/women with trees.jpeg",
   },
 ];
 
@@ -61,27 +61,27 @@ export function SecuritySection() {
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         {/* Header */}
         <div className="mb-20">
-          <span className={`inline-flex items-center gap-4 text-sm font-mono text-white/60 mb-8 transition-all duration-700 ${
+          <span className={`inline-flex items-center gap-4 text-sm font-mono text-black/60 mb-8 transition-all duration-700 ${
             isVisible ? "opacity-100" : "opacity-0"
           }`}>
-            <span className="w-12 h-px bg-white/20" />
+            <span className="w-12 h-px bg-black/20" />
             Commitment
           </span>
           
           {/* Title — full width */}
-          <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] mb-12 text-white transition-all duration-1000 ${
+          <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] mb-12 text-black transition-all duration-1000 ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}>
             Responsible,
             <br />
-            <span className="text-white/30">always.</span>
+            <span className="text-black/30">always.</span>
           </h2>
           
           {/* Description — below title */}
           <div className={`transition-all duration-1000 delay-100 ${
             isVisible ? "opacity-100" : "opacity-0"
           }`}>
-            <p className="text-xl text-white/70 leading-relaxed max-w-2xl">
+            <p className="text-xl text-black/70 leading-relaxed max-w-2xl">
               We are committed to transparency, sustainability, and ethical practices in all our operations and partnerships.
             </p>
           </div>
@@ -100,20 +100,19 @@ export function SecuritySection() {
                   key={feature.image}
                   src={feature.image}
                   alt={feature.title}
-                  className="absolute h-3/4 w-3/4 object-contain object-right transition-opacity duration-500"
+                  className="absolute h-1/2 w-1/2 object-contain object-right transition-opacity duration-500"
                   style={{ 
-                    opacity: activeFeature === index ? 0.85 : 0,
-                    filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)'
+                    opacity: activeFeature === index ? 0.85 : 0
                   }}
                 />
               ))}
             </div>
             
             <div className="relative z-10">
-              <span className="font-mono text-sm text-white/60">Active protection</span>
+              <span className="font-mono text-sm text-black/60">Active protection</span>
               <div className="mt-8">
-                <span className="text-7xl lg:text-8xl font-display text-white">0</span>
-                <span className="block text-white/60 mt-2">Security incidents this year</span>
+                <span className="text-7xl lg:text-8xl font-display text-black">0</span>
+                <span className="block text-black/60 mt-2">Security incidents this year</span>
               </div>
             </div>
             
@@ -122,7 +121,7 @@ export function SecuritySection() {
               {certifications.map((cert, index) => (
                 <span
                   key={cert}
-                  className={`px-3 py-1 border border-white/20 text-xs font-mono text-white/60 transition-all duration-500 ${
+                  className={`px-3 py-1 border border-black/20 text-xs font-mono text-black/60 transition-all duration-500 ${
                     isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
                   }`}
                   style={{ transitionDelay: `${index * 100 + 300}ms` }}
@@ -150,14 +149,14 @@ export function SecuritySection() {
                 <div className="flex items-start gap-4">
                   <div className={`shrink-0 w-10 h-10 flex items-center justify-center border transition-colors ${
                     activeFeature === index 
-                      ? "border-white bg-white text-black" 
-                      : "border-white/20 text-white"
+                      ? "border-black bg-black text-white" 
+                      : "border-black/20 text-black"
                   }`}>
                     <feature.icon className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-medium mb-1 text-white">{feature.title}</h3>
-                    <p className="text-sm text-white/70">{feature.description}</p>
+                    <h3 className="font-medium mb-1 text-black">{feature.title}</h3>
+                    <p className="text-sm text-black/70">{feature.description}</p>
                   </div>
                 </div>
               </div>

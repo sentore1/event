@@ -47,18 +47,15 @@ export function DevelopersSection() {
         }`}
       >
         <img
-          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Upscaled%20Image%20%2813%29-OQ2DiR3ElVsUg8kTvTL1kC5A3Q6maM.png"
+          src="/other images/also deep forest image.jpg"
           alt=""
           aria-hidden="true"
           className="w-full h-full object-cover object-left-top"
-          style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
         />
-        {/* Green overlay */}
-        <div className="absolute inset-0 bg-green-800/20 mix-blend-multiply" />
         {/* Fade left edge */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-white via-white/60 to-transparent" />
         {/* Fade top edge */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white via-transparent to-transparent" />
       </div>
 
       {/* All text content sits on top */}
@@ -69,14 +66,14 @@ export function DevelopersSection() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <span className="inline-flex items-center gap-3 text-sm font-mono text-white/60 mb-6">
-            <span className="w-8 h-px bg-white/30" />
+          <span className="inline-flex items-center gap-3 text-sm font-mono text-black/60 mb-6">
+            <span className="w-8 h-px bg-black/30" />
             Get Involved
           </span>
-          <h2 className="text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-white">
+          <h2 className="text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-black">
             Express yourself.
             <br />
-            <span className="text-white/30">Make an impact.</span>
+            <span className="text-black/30">Make an impact.</span>
           </h2>
         </div>
 
@@ -86,9 +83,8 @@ export function DevelopersSection() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <p className="text-xl text-white/70 mb-12 leading-relaxed max-w-md">
-            A powerful SDK for building, deploying, and orchestrating AI agents. 
-            Define behaviors in code or natural language.
+          <p className="text-xl text-black/70 mb-12 leading-relaxed max-w-md">
+            Join a global movement of artists, activists, and environmental leaders creating positive change through creativity and community action.
           </p>
           <div className="grid grid-cols-2 gap-6">
             {features.map((feature, index) => (
@@ -99,8 +95,8 @@ export function DevelopersSection() {
                 }`}
                 style={{ transitionDelay: `${index * 50 + 200}ms` }}
               >
-                <h3 className="font-medium mb-1 text-white">{feature.title}</h3>
-                <p className="text-sm text-white/70">{feature.description}</p>
+                <h3 className="font-medium mb-1 text-black">{feature.title}</h3>
+                <p className="text-sm text-black/70">{feature.description}</p>
               </div>
             ))}
           </div>

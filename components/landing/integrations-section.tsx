@@ -103,23 +103,23 @@ export function IntegrationsSection() {
 
       {/* Header — centré verticalement sur l'image */}
       <div className="relative z-10 pt-32 lg:pt-40 text-center">
-        <span className={`inline-flex items-center gap-4 text-sm font-mono text-white/60 mb-8 transition-all duration-700 justify-center ${
+        <span className={`inline-flex items-center gap-4 text-sm font-mono text-black/60 mb-8 transition-all duration-700 justify-center ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
-          <span className="w-12 h-px bg-white/20" />
+          <span className="w-12 h-px bg-black/20" />
           Our Partners
-          <span className="w-12 h-px bg-white/20" />
+          <span className="w-12 h-px bg-black/20" />
         </span>
 
-        <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-white transition-all duration-1000 ${
+        <h2 className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-black transition-all duration-1000 ${
           isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
         }`}>
           Building
           <br />
-          <span className="text-white/30">together.</span>
+          <span className="text-black/30">together.</span>
         </h2>
 
-        <p className={`mt-8 text-xl text-white/70 leading-relaxed max-w-lg mx-auto transition-all duration-1000 delay-100 ${
+        <p className={`mt-8 text-xl text-black/70 leading-relaxed max-w-lg mx-auto transition-all duration-1000 delay-100 ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
           We collaborate with organizations, NGOs, and partners committed to environmental conservation and cultural exchange.
@@ -127,22 +127,21 @@ export function IntegrationsSection() {
       </div>
 
       {/* Full-width image */}
-      <div className={`relative left-1/2 -translate-x-1/2 w-screen -mt-16 transition-all duration-1000 delay-200 ${
+      <div className={`relative left-1/2 -translate-x-1/2 w-screen -mt-16 transition-all duration-1000 delay-200 h-[400px] overflow-hidden ${
         isVisible ? "opacity-100" : "opacity-0"
       }`}>
         <img
-          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/connection-KeJwWPQvn6l0a7C48tCARYtNEdC92H.png"
+          src="/other images/lightforest.jpg"
           alt=""
           aria-hidden="true"
-          className="w-full h-auto object-cover"
-          style={{ filter: 'hue-rotate(120deg) saturate(1.5) brightness(0.9)' }}
+          className="w-full h-full object-cover"
         />
       </div>
 
       {/* Integration grid — remonte sur l'image avec spacing mobile approprié */}
       <div className="relative z-10 mt-0 lg:-mt-24 max-w-[1400px] mx-auto px-6 lg:px-12">
         {/* Bottom stats row */}
-        <div className={`flex flex-wrap items-center justify-between gap-8 pt-12 border-t border-white/10 transition-all duration-1000 delay-500 pb-32 lg:pb-40 ${
+        <div className={`flex flex-wrap items-center justify-between gap-8 pt-12 border-t border-black/10 transition-all duration-1000 delay-500 pb-32 lg:pb-40 ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
           <div className="flex flex-wrap gap-12">
