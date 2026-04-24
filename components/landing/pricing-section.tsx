@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, Check, Zap } from "lucide-react";
+import { ArrowRight, Check, Zap, X } from "lucide-react";
 
 const plans = [
   {
@@ -56,6 +56,8 @@ const plans = [
 export function PricingSection() {
   const [isAnnual, setIsAnnual] = useState(true);
   const [isVisible, setIsVisible] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [selectedPlan, setSelectedPlan] = useState<string | null>(null);
   const sectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -69,6 +71,11 @@ export function PricingSection() {
     if (sectionRef.current) observer.observe(sectionRef.current);
     return () => observer.disconnect();
   }, []);
+
+  const handlePlanClick = (planName: string) => {
+    setSelectedPlan(planName);
+    setIsModalOpen(true);
+  };
 
   return (
     <section id="pricing" ref={sectionRef} className="relative py-32 lg:py-40 bg-white">
@@ -170,6 +177,7 @@ export function PricingSection() {
 
                   {/* CTA */}
                   <button
+                    onClick={() => handlePlanClick(plan.name)}
                     className={`w-full py-4 flex items-center justify-center gap-2 text-sm font-medium transition-all group ${
                       plan.highlight
                         ? "bg-white text-black hover:bg-white/90"
@@ -209,6 +217,83 @@ export function PricingSection() {
           </a>
         </div>
       </div>
+
+      {/* Modal */}
+      {isModalOpen && (
+        <div 
+          className="fixed inset-0 bg-black/80 backdrop-blur-sm z-[100] flex items-center justify-center p-4"
+          onClick={() => setIsModalOpen(false)}
+        >
+          <div 
+            className="bg-white rounded-3xl p-8 max-w-2xl w-full relative"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setIsModalOpen(false)}
+              className="absolute top-4 right-4 text-gray-500 hover:text-gray-700 transition-colors"
+            >
+              <X className="w-6 h-6" />
+            </button>
+            
+            <h3 className="text-3xl font-display font-bold text-gray-900 mb-2">{selectedPlan}</h3>
+            <p className="text-gray-600 mb-8">Choose your support method</p>
+            
+            <div className="grid md:grid-cols-2 gap-8">
+              {/* QR Code Option */}
+              <div className="text-center">
+                <h4 className="text-lg font-display font-bold text-gray-900 mb-4">Scan to Donate</h4>
+                <div className="bg-gray-100 p-6 rounded-2xl flex items-center justify-center mb-4">
+                  <img 
+                    src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://greenheroesfestival.com/donate" 
+                    alt="Donation QR Code"
+                    className="w-48 h-48"
+                  />
+                </div>
+                <p className="text-sm text-gray-500">
+                  Scan with your phone to donate
+                </p>
+              </div>
+
+              {/* Form Option */}
+              <div>
+                <h4 className="text-lg font-display font-bold text-gray-900 mb-4">Fill the Form</h4>
+                <form className="space-y-4">
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                    <input 
+                      type="text" 
+                      className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent"
+                      placeholder="Your name"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                    <input 
+                      type="email" 
+                      className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent"
+                      placeholder="your@email.com"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Amount</label>
+                    <input 
+                      type="number" 
+                      className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent"
+                      placeholder="$50"
+                    />
+                  </div>
+                  <button
+                    type="submit"
+                    className="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-lg transition-colors font-medium"
+                  >
+                    Continue to Payment
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
 
       <style jsx>{`
         .text-stroke {

@@ -212,7 +212,7 @@ export function FeaturesSection() {
             {/* Right: image */}
             <div className="hidden lg:block relative w-[42%] shrink-0 overflow-hidden">
               <img
-                src="/other images/valley and other forest image.jpg"
+                src="/other images/planting tree.jpeg"
                 alt=""
                 aria-hidden="true"
                 className="absolute inset-0 w-full h-full object-cover object-center"

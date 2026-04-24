@@ -6,12 +6,13 @@ import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { name: "Home",          href: "/"               },
-  { name: "Support",       href: "/support"        },
-  { name: "#AmGreenAtHome",href: "/green-at-home"  },
-  { name: "Art Forum",     href: "/art-forum"      },
-  { name: "Awards",        href: "/awards"         },
-  { name: "Museum",        href: "/museum"         },
+  { name: "Home", href: "/" },
+  { name: "About", href: "/about" },
+  { name: "#AmGreenAtHome", href: "/green-at-home" },
+  { name: "Art for Green", href: "/art-forum" },
+  { name: "Awards", href: "/awards" },
+  { name: "Museum", href: "/museum" },
+  { name: "Support", href: "/support" },
 ];
 
 export function Navigation() {

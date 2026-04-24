@@ -38,14 +38,15 @@ export function CountdownSection() {
     <section className="relative py-16 lg:py-24 overflow-hidden bg-white">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div className="flex flex-col items-center justify-center text-center">
+          {/* Logo */}
+          <div className="mb-8">
+            <img src="/logo.png" alt="Global Green Heroes Festival" className="h-48 md:h-64 lg:h-80 w-auto" />
+          </div>
+
           <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-black/5 text-black rounded-full text-[10px] font-mono mb-6 uppercase tracking-widest">
             <span className="w-1.5 h-1.5 rounded-full bg-green-600 animate-pulse" />
             October 23, 2026
           </span>
-
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-display mb-16 text-black max-w-3xl leading-tight">
-            Global Green Heroes Festival 2026
-          </h2>
 
           <div className="grid grid-cols-4 gap-4 md:gap-8 lg:gap-16 mb-16 w-full max-w-4xl">
             {[

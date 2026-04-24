@@ -47,7 +47,7 @@ export function DevelopersSection() {
         }`}
       >
         <img
-          src="/other images/also deep forest image.jpg"
+          src="/other images/woman planting a tree.jpeg"
           alt=""
           aria-hidden="true"
           className="w-full h-full object-cover object-left-top"

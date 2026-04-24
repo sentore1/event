@@ -101,7 +101,7 @@ export function HowItWorksSection() {
               isVisible ? "opacity-100" : "opacity-0"
             }`}>
               <img
-                src="/other images/other forest image.jpg"
+                src="/other images/woman having a tree.jpeg"
                 alt=""
                 aria-hidden="true"
                 className="absolute bottom-0 left-0 w-full h-full object-contain object-bottom"

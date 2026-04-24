@@ -271,7 +271,7 @@ export function MetricsSection() {
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
           <img
-            src="/other images/morining forest.jpg"
+            src="/other images/trees with community.jpeg"
             alt=""
             aria-hidden="true"
             className="w-full h-full object-cover"

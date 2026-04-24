@@ -61,20 +61,24 @@ export function CtaSection() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-start gap-4">
-                  <Button
-                    size="lg"
-                    className="bg-white hover:bg-white/90 text-black px-8 h-14 text-base rounded-full group"
-                  >
-                    Get Tickets Now
-                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
-                  </Button>
-                  <Button
-                    size="lg"
-                    variant="outline"
-                    className="h-14 px-8 text-base rounded-full border-white/20 hover:bg-white/5 text-black bg-white hover:bg-white/90"
-                  >
-                    Learn More
-                  </Button>
+                  <a href="/support">
+                    <Button
+                      size="lg"
+                      className="bg-white hover:bg-white/90 text-black px-8 h-14 text-base rounded-full group"
+                    >
+                      Get Tickets Now
+                      <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                    </Button>
+                  </a>
+                  <a href="/about">
+                    <Button
+                      size="lg"
+                      variant="outline"
+                      className="h-14 px-8 text-base rounded-full border-white/20 hover:bg-white/5 text-black bg-white hover:bg-white/90"
+                    >
+                      Learn More
+                    </Button>
+                  </a>
                 </div>
 
                 <p className="text-sm text-black/60 mt-8 font-mono">
@@ -85,7 +89,7 @@ export function CtaSection() {
               {/* Right image */}
               <div className="hidden lg:flex items-end justify-center w-[600px] h-[650px] -mr-16">
                 <img
-                  src="/other images/deep forest.jpg"
+                  src="/other images/women with trees.jpeg"
                   alt="Connected community of green heroes"
                   className="w-full h-full object-contain object-bottom"
                 />
