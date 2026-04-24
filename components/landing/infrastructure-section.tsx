@@ -154,14 +154,14 @@ export function InfrastructureSection() {
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
               <span className="text-5xl lg:text-6xl font-display text-black">99.99%</span>
-              <span className="block text-sm text-black/60 mt-2">Uptime SLA</span>
+              <span className="block text-sm text-black/60 mt-2">Effectiveness</span>
             </div>
             
             <div className={`p-8 border border-foreground/10 bg-foreground/[0.02] transition-all duration-700 delay-200 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}>
               <span className="text-5xl lg:text-6xl font-display text-black">&lt;50ms</span>
-              <span className="block text-sm text-black/60 mt-2">Global latency</span>
+              <span className="block text-sm text-black/60 mt-2">Global Target</span>
             </div>
           </div>
         </div>
