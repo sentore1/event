@@ -30,7 +30,7 @@ export function CtaSection() {
   };
 
   return (
-    <section ref={sectionRef} className="relative py-24 lg:py-32 overflow-hidden bg-white">
+    <section ref={sectionRef} className="relative py-12 lg:py-16 overflow-hidden bg-white">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div
           className={`relative border border-foreground transition-all duration-1000 ${
@@ -50,7 +50,7 @@ export function CtaSection() {
             <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
               {/* Left content */}
               <div className="flex-1">
-                <h2 className="text-6xl md:text-7xl lg:text-[72px] font-display tracking-tight mb-8 leading-[0.95] text-black">
+                <h2 className="text-6xl md:text-7xl lg:text-[96px] font-display font-bold tracking-tight mb-8 leading-[0.95] text-black">
                   Ready to join
                   <br />
                   the movement?

@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
-import fs from "fs";
-import path from "path";
+import { supabase } from "@/lib/supabase";
 
 export async function POST(request: Request) {
   try {
@@ -8,46 +7,45 @@ export async function POST(request: Request) {
     const userId = `USER-${Date.now()}`;
     
     const userData = {
-      userId,
-      ...body,
-      registeredAt: new Date().toISOString(),
+      user_id: userId,
+      name: body.name,
+      email: body.email,
+      phone: body.phone,
+      amount: body.amount,
     };
 
-    const dataDir = path.join(process.cwd(), "data");
-    const filePath = path.join(dataDir, "registrations.json");
+    const { data, error } = await supabase
+      .from('registrations')
+      .insert([userData])
+      .select();
 
-    if (!fs.existsSync(dataDir)) {
-      fs.mkdirSync(dataDir, { recursive: true });
+    if (error) {
+      console.error('Supabase error:', error);
+      return NextResponse.json({ success: false, error: error.message }, { status: 500 });
     }
 
-    let registrations = [];
-    if (fs.existsSync(filePath)) {
-      const fileContent = fs.readFileSync(filePath, "utf-8");
-      registrations = JSON.parse(fileContent);
-    }
-
-    registrations.push(userData);
-    fs.writeFileSync(filePath, JSON.stringify(registrations, null, 2));
-
-    return NextResponse.json({ success: true, userId });
+    return NextResponse.json({ success: true, userId, data });
   } catch (error) {
+    console.error('Registration error:', error);
     return NextResponse.json({ success: false, error: "Registration failed" }, { status: 500 });
   }
 }
 
 export async function GET() {
   try {
-    const filePath = path.join(process.cwd(), "data", "registrations.json");
+    const { data, error } = await supabase
+      .from('registrations')
+      .select('*')
+      .order('created_at', { ascending: false });
     
-    if (!fs.existsSync(filePath)) {
-      return NextResponse.json([]);
+    if (error) {
+      console.error('Supabase error:', error);
+      return NextResponse.json({ error: error.message }, { status: 500 });
     }
-
-    const fileContent = fs.readFileSync(filePath, "utf-8");
-    const registrations = JSON.parse(fileContent);
     
-    return NextResponse.json(registrations);
+    return NextResponse.json(data || []);
   } catch (error) {
+    console.error('Fetch error:', error);
     return NextResponse.json({ error: "Failed to fetch registrations" }, { status: 500 });
   }
 }

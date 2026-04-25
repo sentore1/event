@@ -151,7 +151,7 @@ export function FeaturesSection() {
     <section
       id="features"
       ref={sectionRef}
-      className="relative py-24 lg:py-32 overflow-hidden bg-white"
+      className="relative py-12 lg:py-16 overflow-hidden bg-white"
     >
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         {/* Header - Full width with diagonal layout */}
@@ -163,7 +163,7 @@ export function FeaturesSection() {
                 Festival Pillars
               </span>
               <h2
-                className={`text-6xl md:text-7xl lg:text-[128px] font-display tracking-tight leading-[0.9] text-black transition-all duration-1000 ${
+                className={`text-6xl md:text-7xl lg:text-[128px] font-display font-bold tracking-tight leading-[0.9] text-black transition-all duration-1000 ${
                   isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
               >

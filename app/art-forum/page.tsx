@@ -1,6 +1,8 @@
 import { Navigation } from "@/components/landing/navigation";
 import { FooterSection } from "@/components/landing/footer-section";
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
+import Link from "next/link";
 
 const whyArtForGreen = [
   {
@@ -68,6 +70,15 @@ export default function ArtForumPage() {
               The Art for Green Initiative Forum brings together artists, environmental advocates, youth, innovators, and communities to explore how creativity can drive environmental awareness and sustainable change.
             </p>
           </div>
+
+          <div className="relative w-full h-96 rounded-2xl overflow-hidden mb-12">
+            <Image
+              src="/other images/section image.jpeg"
+              alt="Art for Green Initiative"
+              fill
+              className="object-cover"
+            />
+          </div>
         </div>
       </section>
 
@@ -110,9 +121,11 @@ export default function ArtForumPage() {
             <p className="text-black/70 mb-6">
               The Art for Green Initiative Forum welcomes everyone who believes in the power of creativity to protect the planet.
             </p>
-            <Button className="bg-black text-white hover:bg-black/90">
-              Get Tickets
-            </Button>
+            <Link href="/support">
+              <Button className="bg-black text-white hover:bg-black/90">
+                Get Tickets
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
@@ -123,6 +136,15 @@ export default function ArtForumPage() {
           <p className="text-black/70 mb-12">
             Beyond the annual event, the Art for Green Initiative Forum operates as an ongoing outreach initiative dedicated to engaging young people.
           </p>
+
+          <div className="relative w-full h-80 rounded-2xl overflow-hidden mb-12">
+            <Image
+              src="/other images/forest imagess.jpg"
+              alt="Youth Outreach Program"
+              fill
+              className="object-cover"
+            />
+          </div>
 
           <div className="grid md:grid-cols-3 gap-4">
             {youthPrograms.map((program) => (
@@ -141,9 +163,11 @@ export default function ArtForumPage() {
           <p className="text-black/70 mb-8">
             Whether you are an artist, youth leader, student, or organization, your creativity can inspire environmental change.
           </p>
-          <Button className="bg-white text-black hover:bg-white/90">
-            Join Today
-          </Button>
+          <Link href="/support">
+            <Button className="bg-black text-white hover:bg-black/90">
+              Join Today
+            </Button>
+          </Link>
         </div>
       </section>
 

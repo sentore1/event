@@ -35,15 +35,28 @@ export function CountdownSection() {
   }, []);
 
   return (
-    <section className="relative py-16 lg:py-24 overflow-hidden bg-white">
+    <section className="relative py-8 lg:py-12 overflow-hidden bg-white">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div className="flex flex-col items-center justify-center text-center">
+          {/* Header */}
+          <div className="mb-8">
+            <span className="inline-flex items-center gap-3 text-sm font-mono text-black/60 mb-6">
+              <span className="w-12 h-px bg-black/30" />
+              Event Countdown
+            </span>
+            <h2 className="text-6xl md:text-7xl lg:text-[140px] font-display tracking-tight leading-[0.95] text-black mb-8">
+              Festival
+              <br />
+              <span className="text-black/30">begins in.</span>
+            </h2>
+          </div>
+
           {/* Logo */}
           <div className="mb-8">
             <img src="/logo.png" alt="Global Green Heroes Festival" className="h-48 md:h-64 lg:h-80 w-auto" />
           </div>
 
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-black/5 text-black rounded-full text-[10px] font-mono mb-6 uppercase tracking-widest">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-black/5 text-black rounded-full text-[10px] font-mono mb-12 uppercase tracking-widest">
             <span className="w-1.5 h-1.5 rounded-full bg-green-600 animate-pulse" />
             October 23, 2026
           </span>
@@ -59,7 +72,7 @@ export function CountdownSection() {
                 key={item.label}
                 className="flex flex-col items-center justify-center relative"
               >
-                <div className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-display text-black font-bold mb-3 tabular-nums">
+                <div className="text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-display text-black font-bold mb-3 tabular-nums">
                   {String(item.value).padStart(2, "0")}
                 </div>
                 <div className="text-xs md:text-sm font-mono text-black/50 uppercase tracking-widest">

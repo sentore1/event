@@ -127,7 +127,7 @@ export function IntegrationsSection() {
       </div>
 
       {/* Full-width image */}
-      <div className={`relative left-1/2 -translate-x-1/2 w-screen -mt-16 transition-all duration-1000 delay-200 h-[400px] overflow-hidden ${
+      <div className={`relative left-1/2 -translate-x-1/2 w-screen mt-8 transition-all duration-1000 delay-200 h-[400px] overflow-hidden ${
         isVisible ? "opacity-100" : "opacity-0"
       }`}>
         <img

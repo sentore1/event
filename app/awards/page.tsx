@@ -1,6 +1,8 @@
 import { Navigation } from "@/components/landing/navigation";
 import { FooterSection } from "@/components/landing/footer-section";
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
+import Link from "next/link";
 
 const awardCategories = [
   {
@@ -60,6 +62,15 @@ export default function AwardsPage() {
             Our comprehensive awards program recognizes excellence across film, music, fashion, visual arts, and community impact.
           </p>
 
+          <div className="relative w-full h-96 rounded-2xl overflow-hidden mb-12">
+            <Image
+              src="/other images/other forest image.jpg"
+              alt="Awards Ceremony"
+              fill
+              className="object-cover"
+            />
+          </div>
+
           <div className="grid md:grid-cols-2 gap-4">
             {awardCategories.map((category) => (
               <div key={category.title} className="border border-black/20 rounded-lg p-6 hover:border-black/40 transition-colors">
@@ -77,9 +88,11 @@ export default function AwardsPage() {
           <p className="text-black/70 mb-8">
             Be part of a global celebration of creativity and environmental action.
           </p>
-          <Button className="bg-black text-white hover:bg-black/90">
-            Nominate Someone
-          </Button>
+          <Link href="/support">
+            <Button className="bg-black text-white hover:bg-black/90">
+              Nominate Someone
+            </Button>
+          </Link>
         </div>
       </section>
 

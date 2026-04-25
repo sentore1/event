@@ -38,8 +38,10 @@ export function QrRegistrationSection() {
               Quick Registration
             </span>
 
-            <h2 className="text-5xl md:text-6xl font-display leading-tight mb-6">
-              Register for the Festival
+            <h2 className="text-6xl md:text-7xl lg:text-[140px] font-display tracking-tight leading-[0.95] mb-6">
+              Register for
+              <br />
+              <span className="text-white/60">the Festival.</span>
             </h2>
 
             <p className="text-lg text-white/80 leading-relaxed mb-8 max-w-md">

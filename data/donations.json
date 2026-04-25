@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1777130555186",
+    "name": "John Donor",
+    "email": "donor@example.com",
+    "amount": 100,
+    "message": "Supporting green initiatives",
+    "timestamp": "2026-04-25T15:22:35.186Z",
+    "status": "completed",
+    "updatedAt": "2026-04-25T15:26:57.665Z"
+  },
+  {
+    "id": "1777131162257",
+    "name": "Iteech Devices",
+    "email": "itechdevices7e1@gmail.com",
+    "amount": 50,
+    "message": "",
+    "timestamp": "2026-04-25T15:32:42.257Z",
+    "status": "pending"
+  }
+]

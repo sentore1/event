@@ -49,11 +49,13 @@ export function QrPaymentSection() {
   };
 
   return (
-    <section className="relative py-32 bg-gradient-to-b from-green-50 to-white">
+    <section className="relative py-32 bg-white">
       <div className="max-w-4xl mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="text-5xl md:text-6xl font-display tracking-tight mb-4">
-            Plant a Tree
+          <h2 className="text-6xl md:text-7xl lg:text-[140px] font-display tracking-tight leading-[0.95] mb-4">
+            Plant a
+            <br />
+            <span className="text-black/30">Tree.</span>
           </h2>
           <p className="text-lg text-black/60">
             Register and scan QR code to make your payment
@@ -61,7 +63,7 @@ export function QrPaymentSection() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">
-          <div className="bg-white p-8 rounded-lg border border-black/10">
+          <div className="bg-white p-8 rounded-lg border border-black/10 min-h-[600px]">
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <Label htmlFor="name">Full Name</Label>
@@ -107,7 +109,7 @@ export function QrPaymentSection() {
             </form>
           </div>
 
-          <div className="bg-white p-8 rounded-lg border border-black/10 flex flex-col items-center justify-center">
+          <div className="bg-white p-8 rounded-lg border border-black/10 min-h-[600px] flex flex-col items-center justify-center">
             {qrCode ? (
               <div className="text-center space-y-4">
                 <img src={qrCode} alt="Payment QR Code" className="w-64 h-64" />

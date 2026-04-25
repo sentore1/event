@@ -1,6 +1,17 @@
 import { Navigation } from "@/components/landing/navigation";
 import { FooterSection } from "@/components/landing/footer-section";
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
+import Link from "next/link";
+
+const galleryImages = [
+  "/other images/planting tree.jpeg",
+  "/other images/woman planting a tree.jpeg",
+  "/other images/man planting tree.jpeg",
+  "/other images/trees with community.jpeg",
+  "/other images/women with trees.jpeg",
+  "/other images/woman having a tree.jpeg",
+];
 
 
 
@@ -37,12 +48,17 @@ export default function MuseumPage() {
           </p>
 
           <div className="grid md:grid-cols-3 gap-4">
-            {[...Array(6)].map((_, i) => (
+            {galleryImages.map((image, i) => (
               <div
                 key={i}
-                className="aspect-square bg-black/5 rounded-lg border border-black/20 hover:border-black/40 transition-all cursor-pointer flex items-center justify-center"
+                className="aspect-square bg-black/5 rounded-lg border border-black/20 hover:border-black/40 transition-all cursor-pointer overflow-hidden relative"
               >
-                <p className="text-black/40">Image {i + 1}</p>
+                <Image
+                  src={image}
+                  alt={`Gallery image ${i + 1}`}
+                  fill
+                  className="object-cover hover:scale-105 transition-transform duration-300"
+                />
               </div>
             ))}
           </div>
@@ -73,9 +89,11 @@ export default function MuseumPage() {
           <p className="text-black/70 mb-8">
             Have photos or videos from activities connected to the festival? Share your story with our global community.
           </p>
-          <Button className="bg-black text-white hover:bg-black/90">
-            Submit to the Museum
-          </Button>
+          <Link href="/support">
+            <Button className="bg-black text-white hover:bg-black/90">
+              Submit to the Museum
+            </Button>
+          </Link>
         </div>
       </section>
 
